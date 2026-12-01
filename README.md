@@ -2,157 +2,339 @@
 
 | Metadata | Details |
 | :--- | :--- |
-| **Version** | `0.748.0.7481526` |
-| **Version Hash** | `version-8d7a1009c17e4ff8` |
-| **Official Release Notes** | [Release Notes 748](https://create.roblox.com/docs/release-notes/release-notes-748) |
+| **Version** | `0.749.0.7491426` |
+| **Version Hash** | `version-7f4fdf0456f844a4` |
+| **Official Release Notes** | [Release Notes 749](https://create.roblox.com/docs/release-notes/release-notes-749) |
 
 ---
 
 ## Changelog
 
-* Added Class [Blob](https://create.roblox.com/docs/reference/engine/classes/Blob) {🔒None} [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
-  * Added Function [Blob.Destroy](https://create.roblox.com/docs/reference/engine/classes/Blob#Destroy)
-  * Added Function [Blob.GetMimeType](https://create.roblox.com/docs/reference/engine/classes/Blob#GetMimeType)
-  * Added Function [Blob.GetSizeBytes](https://create.roblox.com/docs/reference/engine/classes/Blob#GetSizeBytes)
-  * Added Function [Blob.ReadBytesAsync](https://create.roblox.com/docs/reference/engine/classes/Blob#ReadBytesAsync) [🏷️ Yields]
-* Update Class [EditableImage](https://create.roblox.com/docs/reference/engine/classes/EditableImage) [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable]
-  * Changed the parameters of Function [EditableImage.DrawCircle](https://create.roblox.com/docs/reference/engine/classes/EditableImage#DrawCircle)
-    from: (center: Vector2, radius: int, color: Color3, transparency: float, combineType: ImageCombineType, antiAliasing: AntiAliasing = Enabled, alphaBlendType: ImageAlphaType = Default)
-    to: (center: Vector2, radius: int, color: Color3, transparency: float = 0, combineType: ImageCombineType = Overwrite, antiAliasing: AntiAliasing = Enabled, alphaBlendType: ImageAlphaType = Default)
-  * Changed the parameters of Function [EditableImage.DrawImage](https://create.roblox.com/docs/reference/engine/classes/EditableImage#DrawImage)
-    from: (position: Vector2, image: EditableImage, combineType: ImageCombineType, alphaBlendType: ImageAlphaType = Default)
-    to: (position: Vector2, image: EditableImage, combineType: ImageCombineType = AlphaBlend, alphaBlendType: ImageAlphaType = Default)
-  * Changed the parameters of Function [EditableImage.DrawLine](https://create.roblox.com/docs/reference/engine/classes/EditableImage#DrawLine)
-    from: (p1: Vector2, p2: Vector2, color: Color3, transparency: float, combineType: ImageCombineType, antiAliasing: AntiAliasing = Enabled, alphaBlendType: ImageAlphaType = Default)
-    to: (p1: Vector2, p2: Vector2, color: Color3, transparency: float = 0, combineType: ImageCombineType = Overwrite, antiAliasing: AntiAliasing = Enabled, alphaBlendType: ImageAlphaType = Default)
-  * Changed the parameters of Function [EditableImage.DrawRectangle](https://create.roblox.com/docs/reference/engine/classes/EditableImage#DrawRectangle)
-    from: (position: Vector2, size: Vector2, color: Color3, transparency: float, combineType: ImageCombineType, alphaBlendType: ImageAlphaType = Default)
-    to: (position: Vector2, size: Vector2, color: Color3, transparency: float = 0, combineType: ImageCombineType = Overwrite, alphaBlendType: ImageAlphaType = Default)
 * Update Class [AdService](https://create.roblox.com/docs/reference/engine/classes/AdService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [AdService.CompleteRewardedVideoGrant](https://create.roblox.com/docs/reference/engine/classes/AdService#CompleteRewardedVideoGrant) (userId: int64, productId: int64) -> null {🚧Monetization}
-  * Added Function [AdService.PlayRewardedVideoAdOnClient](https://create.roblox.com/docs/reference/engine/classes/AdService#PlayRewardedVideoAdOnClient) (player: Player, rewardDetails: Dictionary, placementId: int64) -> null {🚧Monetization}
-  * Added Callback [AdService.OnRewardedVideoAdResult](https://create.roblox.com/docs/reference/engine/classes/AdService#OnRewardedVideoAdResult) [🏷️ NoYield] {🚧Monetization}
-  * Added Callback [AdService.OnShowRewardedVideoAd](https://create.roblox.com/docs/reference/engine/classes/AdService#OnShowRewardedVideoAd) {🚧Monetization}
-* Update Class [AnimatedImageService](https://create.roblox.com/docs/reference/engine/classes/AnimatedImageService) [⬆️Extends: Instance] [🧠Memory: Gui] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Removed Function AnimatedImageService.GetAnimatedImageClipsChangedSignal
-  * Removed Function AnimatedImageService.AddAnimatedImageClipAsync
-  * Removed Function AnimatedImageService.GetAnimatedImageClipFramesAsync
-  * Removed Function AnimatedImageService.GetAnimatedImageClipsAsync
-  * Removed Function AnimatedImageService.GetAnimatedImageFrameIndexAtTimeAsync
+  * Added Function [AdService.GetInterstitialAdStatus](https://create.roblox.com/docs/reference/engine/classes/AdService#GetInterstitialAdStatus) () -> string {🚧Monetization}
 * Update Class [AnimationClipProvider](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider) [⬆️Extends: Instance] [🧠Memory: Animation] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [AnimationClipProvider.GetAnimatedImageClipsChangedSignal](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageClipsChangedSignal) (content: Content) -> RBXScriptSignal {🚧Animation}
-  * Added Function [AnimationClipProvider.AddAnimatedImageClipAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#AddAnimatedImageClipAsync) (content: Content, clipName: string, frames: Array) -> null [🏷️ Yields] {🚧Animation}
-  * Added Function [AnimationClipProvider.GetAnimatedImageClipFramesAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageClipFramesAsync) (content: Content, clipName: string) -> Array [🏷️ Yields] {🚧Animation}
-  * Added Function [AnimationClipProvider.GetAnimatedImageClipsAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageClipsAsync) (content: Content) -> Array [🏷️ Yields] {🚧Animation}
-  * Added Function [AnimationClipProvider.GetAnimatedImageFrameIndexAtTimeAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageFrameIndexAtTimeAsync) (content: Content, clipName: string, timePosition: double) -> int [🏷️ Yields] {🚧Animation}
+  * Changed the security of Function [AnimationClipProvider.GetAnimatedImageClipsChangedSignal](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageClipsChangedSignal)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationClipProvider.AddAnimatedImageClipAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#AddAnimatedImageClipAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationClipProvider.GetAnimatedImageClipFramesAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageClipFramesAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationClipProvider.GetAnimatedImageClipsAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageClipsAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationClipProvider.GetAnimatedImageFrameIndexAtTimeAsync](https://create.roblox.com/docs/reference/engine/classes/AnimationClipProvider#GetAnimatedImageFrameIndexAtTimeAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
 * Update Class [AnimationPlayer](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer) [⬆️Extends: Instance] [🧠Memory: Animation]
-  * Changed MemoryCategory of Class [AnimationPlayer](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer) from `Gui` to `Animation`
-* Update Class [AnimationRigData](https://create.roblox.com/docs/reference/engine/classes/AnimationRigData) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Added Function [AnimationRigData.Inspect](https://create.roblox.com/docs/reference/engine/classes/AnimationRigData#Inspect) () -> Array {🚧Animation, PluginOrOpenCloud}
-* Update Class [AssetImportService](https://create.roblox.com/docs/reference/engine/classes/AssetImportService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Changed the parameters of Function [AssetImportService.UploadVersionedAssetFromPathAsync](https://create.roblox.com/docs/reference/engine/classes/AssetImportService#UploadVersionedAssetFromPathAsync)
-    from: (filepath: string, createAssetRequest: Dictionary, assetId: int64 = 0)
-    to: (filepath: string, createAssetRequest: Dictionary, assetId: int64 = 0, progressCallback: Function? = nil)
-* Update Class [AvatarChatService](https://create.roblox.com/docs/reference/engine/classes/AvatarChatService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Event [AvatarChatService.PlayerClientFeaturesResolved](https://create.roblox.com/docs/reference/engine/classes/AvatarChatService#PlayerClientFeaturesResolved)
-* Update Class [WrapLayer](https://create.roblox.com/docs/reference/engine/classes/WrapLayer) [⬆️Extends: BaseWrap] [🧠Memory: Instances]
-  * Added Property [WrapLayer.NonUniformScaleContent](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#NonUniformScaleContent): Content {🚧Read: AvatarAppearance | Write: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Added Property [WrapLayer.RotateUniformScaleContent](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#RotateUniformScaleContent): Content {🚧Read: AvatarAppearance | Write: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Changed the security of Property [WrapLayer.TargetShaping](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#TargetShaping)
-    from: {🔒Read:None, Write:PluginSecurity}
-    to: {🔒None}
-  * Changed the capabilities of Property [WrapLayer.TargetShaping](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#TargetShaping)
-    from: {🚧Read: AvatarAppearance}
-    to: {🚧Read: AvatarAppearance | Write: AvatarAppearance}
-  * Added Property [WrapLayer.UniformScaleContent](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#UniformScaleContent): Content {🚧Read: AvatarAppearance | Write: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Removed Property WrapLayer.RotateScaleDeformationMap
-  * Removed Property WrapLayer.ScaleOnlyDeformationMap
-* Update Class [CaptureService](https://create.roblox.com/docs/reference/engine/classes/CaptureService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [CaptureService.CloneForSnapshot](https://create.roblox.com/docs/reference/engine/classes/CaptureService#CloneForSnapshot) (instances: Instances, includeNonArchivable: bool = false) -> SceneSnapshot {🚧Capture}
-* Update Class [CloudClientService](https://create.roblox.com/docs/reference/engine/classes/CloudClientService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [CloudClientService.ReportOfferDecision](https://create.roblox.com/docs/reference/engine/classes/CloudClientService#ReportOfferDecision) (reservationToken: string, decision: string) -> null
-* Update Class [ExperienceService](https://create.roblox.com/docs/reference/engine/classes/ExperienceService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [ExperienceService.GetConnectedServerInfo](https://create.roblox.com/docs/reference/engine/classes/ExperienceService#GetConnectedServerInfo) () -> Dictionary
-  * Added Function [ExperienceService.GetConnectedServerProbeSnapshot](https://create.roblox.com/docs/reference/engine/classes/ExperienceService#GetConnectedServerProbeSnapshot) () -> Array
-  * Added Function [ExperienceService.SetConnectedServerProbingActive](https://create.roblox.com/docs/reference/engine/classes/ExperienceService#SetConnectedServerProbingActive) (active: bool) -> bool
-* Added Class [FilePickerService](https://create.roblox.com/docs/reference/engine/classes/FilePickerService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [FilePickerService.IsSupported](https://create.roblox.com/docs/reference/engine/classes/FilePickerService#IsSupported)
-  * Added Function [FilePickerService.PickFilesAsync](https://create.roblox.com/docs/reference/engine/classes/FilePickerService#PickFilesAsync) [🏷️ Yields]
-* Update Class [BoxHandleAdornment](https://create.roblox.com/docs/reference/engine/classes/BoxHandleAdornment) [⬆️Extends: HandleAdornment] [🧠Memory: Instances]
-  * Changed the security of Property [BoxHandleAdornment.DoubleSided](https://create.roblox.com/docs/reference/engine/classes/BoxHandleAdornment#DoubleSided)
+  * Changed the security of Property [AnimationPlayer.AnimationContent](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#AnimationContent)
     from: {🔒RobloxScriptSecurity}
     to: {🔒None}
-* Update Class [ConeHandleAdornment](https://create.roblox.com/docs/reference/engine/classes/ConeHandleAdornment) [⬆️Extends: HandleAdornment] [🧠Memory: Instances]
-  * Changed the security of Property [ConeHandleAdornment.DoubleSided](https://create.roblox.com/docs/reference/engine/classes/ConeHandleAdornment#DoubleSided)
+  * Changed the security of Property [AnimationPlayer.AutoPlay](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#AutoPlay)
     from: {🔒RobloxScriptSecurity}
     to: {🔒None}
-* Update Class [CylinderHandleAdornment](https://create.roblox.com/docs/reference/engine/classes/CylinderHandleAdornment) [⬆️Extends: HandleAdornment] [🧠Memory: Instances]
-  * Changed the security of Property [CylinderHandleAdornment.DoubleSided](https://create.roblox.com/docs/reference/engine/classes/CylinderHandleAdornment#DoubleSided)
+  * Changed the security of Property [AnimationPlayer.Enabled](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Enabled)
     from: {🔒RobloxScriptSecurity}
     to: {🔒None}
-* Update Class [ImageHandleAdornment](https://create.roblox.com/docs/reference/engine/classes/ImageHandleAdornment) [⬆️Extends: HandleAdornment] [🧠Memory: Instances]
-  * Changed the security of Property [ImageHandleAdornment.DoubleSided](https://create.roblox.com/docs/reference/engine/classes/ImageHandleAdornment#DoubleSided)
+  * Changed the security of Property [AnimationPlayer.IsPlaying](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#IsPlaying)
     from: {🔒RobloxScriptSecurity}
     to: {🔒None}
-* Update Class [PyramidHandleAdornment](https://create.roblox.com/docs/reference/engine/classes/PyramidHandleAdornment) [⬆️Extends: HandleAdornment] [🧠Memory: Instances]
-  * Changed the security of Property [PyramidHandleAdornment.DoubleSided](https://create.roblox.com/docs/reference/engine/classes/PyramidHandleAdornment#DoubleSided)
+  * Changed the security of Property [AnimationPlayer.Loop](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Loop)
     from: {🔒RobloxScriptSecurity}
     to: {🔒None}
-* Update Class [SphereHandleAdornment](https://create.roblox.com/docs/reference/engine/classes/SphereHandleAdornment) [⬆️Extends: HandleAdornment] [🧠Memory: Instances]
-  * Changed the security of Property [SphereHandleAdornment.DoubleSided](https://create.roblox.com/docs/reference/engine/classes/SphereHandleAdornment#DoubleSided)
+  * Changed the security of Property [AnimationPlayer.Speed](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Speed)
     from: {🔒RobloxScriptSecurity}
     to: {🔒None}
-* Update Class [Humanoid](https://create.roblox.com/docs/reference/engine/classes/Humanoid) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Added Property [Humanoid.UsesAvatarCollider](https://create.roblox.com/docs/reference/engine/classes/Humanoid#UsesAvatarCollider): bool [🏷️ Hidden] {🚧Read: AvatarBehavior} [⚡ThreadSafety: ReadSafe]
-  * Added Function [Humanoid.GetCanCollideOnDeath](https://create.roblox.com/docs/reference/engine/classes/Humanoid#GetCanCollideOnDeath) (part: BasePart, fallback: bool) -> bool {🚧AvatarBehavior} [⚡ThreadSafety: Safe]
-  * Added Function [Humanoid.PlayAvatarEffectAsync](https://create.roblox.com/docs/reference/engine/classes/Humanoid#PlayAvatarEffectAsync) (assetId: int64) -> Instances [🏷️ Yields]
-* Update Class [Lighting](https://create.roblox.com/docs/reference/engine/classes/Lighting) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Property [Lighting.LightAttenuationMode](https://create.roblox.com/docs/reference/engine/classes/Lighting#LightAttenuationMode): LightAttenuationMode {🚧Read: Environment | Write: PluginOrOpenCloud} [⚡ThreadSafety: ReadSafe]
-* Update Class [Player](https://create.roblox.com/docs/reference/engine/classes/Player) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Added Function [Player.HasSpawnEffectPlayed](https://create.roblox.com/docs/reference/engine/classes/Player#HasSpawnEffectPlayed) () -> bool {🚧Players}
-* Update Class [ColorCorrectionEffect](https://create.roblox.com/docs/reference/engine/classes/ColorCorrectionEffect) [⬆️Extends: PostEffect] [🧠Memory: Instances]
-  * Added Property [ColorCorrectionEffect.ColorLutContent](https://create.roblox.com/docs/reference/engine/classes/ColorCorrectionEffect#ColorLutContent): Content {🚧Read: Environment} [⚡ThreadSafety: ReadSafe]
-  * Added Property [ColorCorrectionEffect.ColorLutIntensity](https://create.roblox.com/docs/reference/engine/classes/ColorCorrectionEffect#ColorLutIntensity): float {🚧Read: Environment} [⚡ThreadSafety: ReadSafe]
-* Update Class [ControllerPartSensor](https://create.roblox.com/docs/reference/engine/classes/ControllerPartSensor) [⬆️Extends: ControllerSensor] [🧠Memory: Instances]
-  * Added Function [ControllerPartSensor.GetExtents](https://create.roblox.com/docs/reference/engine/classes/ControllerPartSensor#GetExtents) () -> any [🏷️ NotBrowsable] {🚧Basic}
-* Added Class [SessionStorage](https://create.roblox.com/docs/reference/engine/classes/SessionStorage) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-* Update Class [Studio](https://create.roblox.com/docs/reference/engine/classes/Studio) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Property [Studio.AutoPlayAnimatedImages](https://create.roblox.com/docs/reference/engine/classes/Studio#AutoPlayAnimatedImages): bool [🏷️ Hidden] [🏷️ NotReplicated] [⚡ThreadSafety: ReadSafe]
-  * Added Property [Studio.CameraFocusFillPercent](https://create.roblox.com/docs/reference/engine/classes/Studio#CameraFocusFillPercent): float [⚡ThreadSafety: ReadSafe]
-  * Added Property [Studio.CameraNavigationModelLocked](https://create.roblox.com/docs/reference/engine/classes/Studio#CameraNavigationModelLocked): bool [⚡ThreadSafety: ReadSafe]
-  * Added Property [Studio.CameraRotateCursorLock](https://create.roblox.com/docs/reference/engine/classes/Studio#CameraRotateCursorLock): CameraRotateCursorLock [⚡ThreadSafety: ReadSafe]
-  * Added Property [Studio.Camera Orbit Speed](https://create.roblox.com/docs/reference/engine/classes/Studio#Camera%20Orbit%20Speed): float [⚡ThreadSafety: ReadSafe]
-* Update Class [StudioCameraService](https://create.roblox.com/docs/reference/engine/classes/StudioCameraService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Property [StudioCameraService.GraspDistance](https://create.roblox.com/docs/reference/engine/classes/StudioCameraService#GraspDistance): float [⚡ThreadSafety: ReadSafe]
-* Update Class [TeleportOptions](https://create.roblox.com/docs/reference/engine/classes/TeleportOptions) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Added Property [TeleportOptions.ForcePublicServer](https://create.roblox.com/docs/reference/engine/classes/TeleportOptions#ForcePublicServer): bool {🚧Read: Teleport | Write: Teleport} [⚡ThreadSafety: ReadSafe]
-* Update Class [UGCValidationService](https://create.roblox.com/docs/reference/engine/classes/UGCValidationService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [UGCValidationService.GetCurveAnimationRenderedFrames](https://create.roblox.com/docs/reference/engine/classes/UGCValidationService#GetCurveAnimationRenderedFrames) (curveAnimation: Instance, templateRig: Model, classicTemplateRig: Model, maxDuration: float) -> Dictionary
-* Update Class [VRService](https://create.roblox.com/docs/reference/engine/classes/VRService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Property [VRService.VRSessionActive](https://create.roblox.com/docs/reference/engine/classes/VRService#VRSessionActive): bool [🏷️ Hidden] [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: Input} [⚡ThreadSafety: ReadSafe]
-* Update Class [ParticipantHandle](https://create.roblox.com/docs/reference/engine/classes/ParticipantHandle) [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
-  * Added Function [ParticipantHandle.InvokePluginCommand](https://create.roblox.com/docs/reference/engine/classes/ParticipantHandle#InvokePluginCommand) (command: string, args: Dictionary = nil) -> string {🚧InternalTest}
-* Added Class [PickedFile](https://create.roblox.com/docs/reference/engine/classes/PickedFile) {🔒None} [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
-  * Added Function [PickedFile.Destroy](https://create.roblox.com/docs/reference/engine/classes/PickedFile#Destroy)
-  * Added Function [PickedFile.GetExtension](https://create.roblox.com/docs/reference/engine/classes/PickedFile#GetExtension)
-  * Added Function [PickedFile.GetMimeType](https://create.roblox.com/docs/reference/engine/classes/PickedFile#GetMimeType)
-  * Added Function [PickedFile.GetName](https://create.roblox.com/docs/reference/engine/classes/PickedFile#GetName)
-  * Added Function [PickedFile.LoadAsync](https://create.roblox.com/docs/reference/engine/classes/PickedFile#LoadAsync) [🏷️ Yields]
-* Added Class [SceneSnapshot](https://create.roblox.com/docs/reference/engine/classes/SceneSnapshot) {🔒None} [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
-  * Added Function [SceneSnapshot.GetRoots](https://create.roblox.com/docs/reference/engine/classes/SceneSnapshot#GetRoots)
-  * Added Function [SceneSnapshot.GetSourceGuid](https://create.roblox.com/docs/reference/engine/classes/SceneSnapshot#GetSourceGuid)
-* Added Enum [CameraRotateCursorLock](https://create.roblox.com/docs/reference/engine/enums/CameraRotateCursorLock)
-  * Added EnumItem `Never` (0)
-  * Added EnumItem `FpsOnly` (1)
-  * Added EnumItem `BothModes` (2)
+  * Changed the security of Property [AnimationPlayer.TimePosition](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#TimePosition)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationPlayer.GetParameter](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#GetParameter)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationPlayer.Pause](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Pause)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationPlayer.Play](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Play)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationPlayer.SetParameter](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#SetParameter)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Function [AnimationPlayer.Stop](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Stop)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Event [AnimationPlayer.Ended](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Ended)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the security of Event [AnimationPlayer.Stopped](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#Stopped)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+* Update Class [AnimationTrack](https://create.roblox.com/docs/reference/engine/classes/AnimationTrack) [⬆️Extends: Instance] [🧠Memory: Animation] [🏷️ NotCreatable]
+  * Added Function [AnimationTrack.GetInternalDebugData](https://create.roblox.com/docs/reference/engine/classes/AnimationTrack#GetInternalDebugData) () -> Dictionary {🚧Animation, InternalTest}
+* Update Class [AssetQualityService](https://create.roblox.com/docs/reference/engine/classes/AssetQualityService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [AssetQualityService.CloneAndFixUpForUpload](https://create.roblox.com/docs/reference/engine/classes/AssetQualityService#CloneAndFixUpForUpload) (root: Instance) -> Instance
+  * Added Function [AssetQualityService.GetBundleUploadParts](https://create.roblox.com/docs/reference/engine/classes/AssetQualityService#GetBundleUploadParts) (root: Instance, bundleTypeId: int) -> Array
+  * Added Function [AssetQualityService.ValidateForUploadAsync](https://create.roblox.com/docs/reference/engine/classes/AssetQualityService#ValidateForUploadAsync) (instances: Array, assetTypeIds: Array, bundleTypeId: int, consumerName: string) -> Dictionary [🏷️ Yields]
+* Update Class [AssetService](https://create.roblox.com/docs/reference/engine/classes/AssetService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Function [AssetService.GetComposedDecalLayers](https://create.roblox.com/docs/reference/engine/classes/AssetService#GetComposedDecalLayers) (decal: Decal) -> Array {🚧PluginOrOpenCloud}
+* Update Class [Atmosphere](https://create.roblox.com/docs/reference/engine/classes/Atmosphere) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [Atmosphere.StartDistance](https://create.roblox.com/docs/reference/engine/classes/Atmosphere#StartDistance): float [🏷️ NotBrowsable] {🚧Read: Environment | Write: Environment} [⚡ThreadSafety: ReadSafe]
+* Update Class [AudioRecorder](https://create.roblox.com/docs/reference/engine/classes/AudioRecorder) [⬆️Extends: Instance] [🧠Memory: Internal] [🏷️ NotBrowsable]
+  * Added Property [AudioRecorder.Layout](https://create.roblox.com/docs/reference/engine/classes/AudioRecorder#Layout): AudioChannelLayout {🚧Read: Audio | Write: Audio} [⚡ThreadSafety: ReadSafe]
+* Update Class [AvatarAbilityRules](https://create.roblox.com/docs/reference/engine/classes/AvatarAbilityRules) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [AvatarAbilityRules.HighFidelityMotionEnabled](https://create.roblox.com/docs/reference/engine/classes/AvatarAbilityRules#HighFidelityMotionEnabled): bool [⚡ThreadSafety: ReadSafe]
+* Update Class [AvatarAccessoryRules](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Changed the serialization of Property [AvatarAccessoryRules.BackAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#BackAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAccessoryRules.FaceAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#FaceAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAccessoryRules.FrontAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#FrontAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAccessoryRules.HairAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#HairAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAccessoryRules.HeadAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#HeadAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAccessoryRules.NeckAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#NeckAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAccessoryRules.ShoulderAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#ShoulderAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAccessoryRules.WaistAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAccessoryRules#WaistAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+* Update Class [AvatarAnimationRules](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Changed the serialization of Property [AvatarAnimationRules.ClimbAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#ClimbAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.FallAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#FallAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.IdleAltAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#IdleAltAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.IdleAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#IdleAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.JumpAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#JumpAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.MoodAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#MoodAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.RunAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#RunAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.SwimAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#SwimAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.SwimIdleAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#SwimIdleAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarAnimationRules.WalkAnimationOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#WalkAnimationOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+* Update Class [AvatarBodyRules](https://create.roblox.com/docs/reference/engine/classes/AvatarBodyRules) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Changed the serialization of Property [AvatarBodyRules.HeadOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarBodyRules#HeadOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarBodyRules.LeftArmOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarBodyRules#LeftArmOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarBodyRules.LeftLegOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarBodyRules#LeftLegOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarBodyRules.RightArmOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarBodyRules#RightArmOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarBodyRules.RightLegOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarBodyRules#RightLegOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarBodyRules.TorsoOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarBodyRules#TorsoOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+* Update Class [AvatarClothingRules](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Changed the serialization of Property [AvatarClothingRules.ClassicPantsOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#ClassicPantsOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.ClassicShirtOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#ClassicShirtOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.ClassicTShirtOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#ClassicTShirtOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.DressSkirtAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#DressSkirtAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.JacketAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#JacketAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.LeftShoeAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#LeftShoeAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.PantsAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#PantsAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.RightShoeAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#RightShoeAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.ShirtAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#ShirtAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.ShortsAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#ShortsAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.SweaterAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#SweaterAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+  * Changed the serialization of Property [AvatarClothingRules.TShirtAccessoryOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarClothingRules#TShirtAccessoryOverride)
+    from: [💾|📁Serialized]
+    to: [🚫None]
+* Update Class [AvatarCreationService](https://create.roblox.com/docs/reference/engine/classes/AvatarCreationService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Function [AvatarCreationService.ClearMockSelfieInput](https://create.roblox.com/docs/reference/engine/classes/AvatarCreationService#ClearMockSelfieInput) () -> null {🚧InternalTest}
+  * Added Function [AvatarCreationService.SetMockSelfieInput](https://create.roblox.com/docs/reference/engine/classes/AvatarCreationService#SetMockSelfieInput) (mockImage: EditableImage) -> null {🚧InternalTest}
+  * Changed the parameters of Function [AvatarCreationService.ValidateUGCAccessoryAsync](https://create.roblox.com/docs/reference/engine/classes/AvatarCreationService#ValidateUGCAccessoryAsync)
+    from: (player: Player, accessory: Instance, accessoryType: AccessoryType)
+    to: (player: Player = nil, accessory: Instance = nil, accessoryType: AccessoryType = Unknown)
+  * Changed the parameters of Function [AvatarCreationService.ValidateUGCBodyPartAsync](https://create.roblox.com/docs/reference/engine/classes/AvatarCreationService#ValidateUGCBodyPartAsync)
+    from: (player: Player, instance: Instance, bodyPart: BodyPart)
+    to: (player: Player = nil, instance: Instance = nil, bodyPart: BodyPart = Head)
+  * Changed the parameters of Function [AvatarCreationService.ValidateUGCFullBodyAsync](https://create.roblox.com/docs/reference/engine/classes/AvatarCreationService#ValidateUGCFullBodyAsync)
+    from: (player: Player, humanoidDescription: HumanoidDescription)
+    to: (player: Player = nil, humanoidDescription: HumanoidDescription = nil)
+* Update Class [StarterGui](https://create.roblox.com/docs/reference/engine/classes/StarterGui) [⬆️Extends: BasePlayerGui] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Property [StarterGui.InteractionMode](https://create.roblox.com/docs/reference/engine/classes/StarterGui#InteractionMode): UIInteractionMode {🚧Read: UI, PluginOrOpenCloud | Write: PluginOrOpenCloud} [⚡ThreadSafety: ReadSafe]
+* Added Class [DataModelChangeLogService](https://create.roblox.com/docs/reference/engine/classes/DataModelChangeLogService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+* Update Class [ExperienceStateRecordingService](https://create.roblox.com/docs/reference/engine/classes/ExperienceStateRecordingService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Event [ExperienceStateRecordingService.ScreenContextReplaying](https://create.roblox.com/docs/reference/engine/classes/ExperienceStateRecordingService#ScreenContextReplaying)
+* Added Class [CustomFaceControls](https://create.roblox.com/docs/reference/engine/classes/CustomFaceControls) {🔒None} [⬆️Extends: FaceControls] [🧠Memory: Animation]
+  * Added Property [CustomFaceControls.CustomControlNames](https://create.roblox.com/docs/reference/engine/classes/CustomFaceControls#CustomControlNames) {🚧Read: Animation} [⚡ThreadSafety: ReadSafe]
+  * Added Function [CustomFaceControls.GetControl](https://create.roblox.com/docs/reference/engine/classes/CustomFaceControls#GetControl) {🚧Animation}
+  * Added Function [CustomFaceControls.GetControlNames](https://create.roblox.com/docs/reference/engine/classes/CustomFaceControls#GetControlNames) {🚧Animation}
+  * Added Function [CustomFaceControls.SetControl](https://create.roblox.com/docs/reference/engine/classes/CustomFaceControls#SetControl) {🚧Animation}
+* Update Class [InputBinding](https://create.roblox.com/docs/reference/engine/classes/InputBinding) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Function [InputBinding.Recalibrate](https://create.roblox.com/docs/reference/engine/classes/InputBinding#Recalibrate) () -> null {🚧Input}
+* Added Class [NavigationGenerator](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances]
+* Added Class [NavigationLink](https://create.roblox.com/docs/reference/engine/classes/NavigationLink) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances]
+* Added Class [NavigationModifier](https://create.roblox.com/docs/reference/engine/classes/NavigationModifier) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances]
+* Added Class [NavigationService](https://create.roblox.com/docs/reference/engine/classes/NavigationService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+* Update Class [Workspace](https://create.roblox.com/docs/reference/engine/classes/Workspace) [⬆️Extends: WorldRoot] [🧠Memory: BaseParts] [🏷️ NotCreatable] [🏷️ Service]
+  * Removed Property Workspace.ReplicateInstanceDestroySetting
+* Update Class [ParticleEmitter](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [ParticleEmitter.AlphaErosion](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#AlphaErosion): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.BaseWarpStrength](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#BaseWarpStrength): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailContent](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailContent): Content {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailEnabled](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailEnabled): bool {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailRotSpeed](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailRotSpeed): NumberRange {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailRotation](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailRotation): NumberRange {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailScrollSpeedX](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailScrollSpeedX): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailScrollSpeedY](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailScrollSpeedY): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailSize](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailSize): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailSquash](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailSquash): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.DetailWarpStrength](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#DetailWarpStrength): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpContent](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpContent): Content {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpEnabled](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpEnabled): bool {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpRotSpeed](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpRotSpeed): NumberRange {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpRotation](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpRotation): NumberRange {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpScrollSpeedX](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpScrollSpeedX): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpScrollSpeedY](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpScrollSpeedY): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpSize](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpSize): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter.WarpSquash](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter#WarpSquash): NumberSequence {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+* Update Class [ParticleEmitter2D](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotBrowsable]
+  * Added Property [ParticleEmitter2D.AlphaErosion](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#AlphaErosion): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.BaseWarpStrength](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#BaseWarpStrength): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailContent](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailContent): Content [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailEnabled](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailEnabled): bool [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailRotSpeed](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailRotSpeed): NumberRange [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailRotation](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailRotation): NumberRange [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailScrollSpeedX](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailScrollSpeedX): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailScrollSpeedY](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailScrollSpeedY): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailSize](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailSize): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailSquash](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailSquash): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.DetailWarpStrength](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#DetailWarpStrength): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpContent](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpContent): Content [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpEnabled](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpEnabled): bool [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpRotSpeed](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpRotSpeed): NumberRange [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpRotation](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpRotation): NumberRange [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpScrollSpeedX](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpScrollSpeedX): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpScrollSpeedY](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpScrollSpeedY): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpSize](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpSize): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+  * Added Property [ParticleEmitter2D.WarpSquash](https://create.roblox.com/docs/reference/engine/classes/ParticleEmitter2D#WarpSquash): NumberSequence [🏷️ NotBrowsable] {🚧Read: Basic | Write: Basic} [⚡ThreadSafety: ReadSafe]
+* Added Class [QueueMessage](https://create.roblox.com/docs/reference/engine/classes/QueueMessage) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
+  * Added Property [QueueMessage.Id](https://create.roblox.com/docs/reference/engine/classes/QueueMessage#Id) [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: DataStore | Write: DataStore} [⚡ThreadSafety: ReadSafe]
+  * Added Property [QueueMessage.Key](https://create.roblox.com/docs/reference/engine/classes/QueueMessage#Key) [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: DataStore | Write: DataStore} [⚡ThreadSafety: ReadSafe]
+  * Added Property [QueueMessage.PublishedAt](https://create.roblox.com/docs/reference/engine/classes/QueueMessage#PublishedAt) [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: DataStore | Write: DataStore} [⚡ThreadSafety: ReadSafe]
+  * Added Function [QueueMessage.GetValue](https://create.roblox.com/docs/reference/engine/classes/QueueMessage#GetValue) {🚧DataStore}
+* Added Class [ScriptDiagnosticsService](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [ScriptDiagnosticsService.GetActiveDocumentUri](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService#GetActiveDocumentUri)
+  * Added Function [ScriptDiagnosticsService.GetDiagnostics](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService#GetDiagnostics)
+  * Added Function [ScriptDiagnosticsService.OpenDiagnostic](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService#OpenDiagnostic)
+  * Added Function [ScriptDiagnosticsService.OpenDiagnosticDocumentation](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService#OpenDiagnosticDocumentation)
+  * Added Event [ScriptDiagnosticsService.ActiveDocumentChanged](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService#ActiveDocumentChanged)
+  * Added Event [ScriptDiagnosticsService.DiagnosticsChanged](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService#DiagnosticsChanged)
+* Update Class [GlobalSettings](https://create.roblox.com/docs/reference/engine/classes/GlobalSettings) [⬆️Extends: GenericSettings] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotBrowsable]
+  * Changed the parameters of Function [GlobalSettings.SetFFlagOverrides](https://create.roblox.com/docs/reference/engine/classes/GlobalSettings#SetFFlagOverrides)
+    from: (overrides: string)
+    to: (overrides: string, applyFlagsDangerous: bool = false)
+* Update Class [StandardQueue](https://create.roblox.com/docs/reference/engine/classes/StandardQueue) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
+  * Changed the parameters of Function [StandardQueue.PublishAsync](https://create.roblox.com/docs/reference/engine/classes/StandardQueue#PublishAsync)
+    from: (data: Variant, messageKey: string = )
+    to: (messageValue: Variant, messageKey: string = )
+* Update Class [StarterPlayer](https://create.roblox.com/docs/reference/engine/classes/StarterPlayer) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Function [StarterPlayer.GetLoadCharacterLayeredClothing](https://create.roblox.com/docs/reference/engine/classes/StarterPlayer#GetLoadCharacterLayeredClothing) () -> LoadCharacterLayeredClothing {🚧Players, PluginOrOpenCloud}
+  * Added Function [StarterPlayer.SetLoadCharacterLayeredClothing](https://create.roblox.com/docs/reference/engine/classes/StarterPlayer#SetLoadCharacterLayeredClothing) (mode: LoadCharacterLayeredClothing) -> null {🚧Players, PluginOrOpenCloud}
+* Update Class [TextChatCommand](https://create.roblox.com/docs/reference/engine/classes/TextChatCommand) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [TextChatCommand.DeliverMessage](https://create.roblox.com/docs/reference/engine/classes/TextChatCommand#DeliverMessage): bool {🚧Read: Chat} [⚡ThreadSafety: ReadSafe]
+  * Added Property [TextChatCommand.MatchMode](https://create.roblox.com/docs/reference/engine/classes/TextChatCommand#MatchMode): TextChatCommandMatchMode {🚧Read: Chat} [⚡ThreadSafety: ReadSafe]
 * Update Enum [DomainType](https://create.roblox.com/docs/reference/engine/enums/DomainType)
-  * Added EnumItem `Experience` (1)
-  * Added EnumItem `Group` (2)
-  * Added EnumItem `OAuth` (3)
-  * Removed EnumItem `EXPERIENCE`
-  * Removed EnumItem `OAUTH`
-* Update Enum [EngineFolder](https://create.roblox.com/docs/reference/engine/enums/EngineFolder)
-  * Added EnumItem `ClientSettings` (3)
-* Added Enum [LightAttenuationMode](https://create.roblox.com/docs/reference/engine/enums/LightAttenuationMode)
-  * Added EnumItem `Legacy` (0)
-  * Added EnumItem `Realistic` (1)
+  * Added EnumItem `Global` (4)
+* Update Enum [InputActionType](https://create.roblox.com/docs/reference/engine/enums/InputActionType)
+  * Added EnumItem `CFrame` (5)
+* Update Enum [InternalVideoUsage](https://create.roblox.com/docs/reference/engine/enums/InternalVideoUsage)
+  * Added EnumItem `InterstitialAd` (4)
+* Update Enum [KeyCode](https://create.roblox.com/docs/reference/engine/enums/KeyCode)
+  * Added EnumItem `RotationRate` (1061)
+  * Added EnumItem `PitchRate` (1062)
+  * Added EnumItem `YawRate` (1063)
+  * Added EnumItem `RollRate` (1064)
+  * Added EnumItem `LinearAcceleration` (1070)
+  * Added EnumItem `Gravity` (1075)
+  * Added EnumItem `PitchTilt` (1080)
+  * Added EnumItem `RollTilt` (1081)
+  * Added EnumItem `SpatialOrientation` (1082)
+* Update Enum [ModerationResultLabel](https://create.roblox.com/docs/reference/engine/enums/ModerationResultLabel)
+  * Added EnumItem `HighSeverity` (10)
+  * Added EnumItem `Bullying` (11)
+  * Added EnumItem `Discrimination` (12)
+  * Added EnumItem `Violence` (13)
+  * Added EnumItem `RomanticOrSexual` (14)
+  * Removed EnumItem `ChildExploitation`
+  * Removed EnumItem `SuicideSelfInjuryAndHarmfulBehavior`
+  * Removed EnumItem `ThreatsBullyingAndHarassment`
+  * Removed EnumItem `TerrorismAndViolentExtremism`
+  * Removed EnumItem `DiscriminationSlursAndHateSpeech`
+  * Removed EnumItem `RealWorldSensitiveEvents`
+  * Removed EnumItem `ViolentContentAndGore`
+  * Removed EnumItem `RomanticAndSexualContent`
+  * Removed EnumItem `IllegalAndRegulatedGoodsAndActivities`
+* Added Enum [TextChatCommandMatchMode](https://create.roblox.com/docs/reference/engine/enums/TextChatCommandMatchMode)
+  * Added EnumItem `StartsWith` (0)
+  * Added EnumItem `Exact` (1)
+  * Added EnumItem `WholeWord` (2)
+* Added Enum [UIInteractionMode](https://create.roblox.com/docs/reference/engine/enums/UIInteractionMode)
+  * Added EnumItem `AllowUserChoice` (0)
+  * Added EnumItem `FocusSelection` (1)
+  * Added EnumItem `VirtualCursor` (2)
+* Added Enum [WindowFullscreenMethod](https://create.roblox.com/docs/reference/engine/enums/WindowFullscreenMethod)
+  * Added EnumItem `OsWindowControl` (0)
+  * Added EnumItem `KeyboardShortcut` (1)
+  * Added EnumItem `InGameMenu` (2)
+  * Added EnumItem `TitleBar` (3)
+  * Added EnumItem `Programmatic` (4)
