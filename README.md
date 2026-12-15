@@ -2,439 +2,547 @@
 
 | Metadata | Details |
 | :--- | :--- |
-| **Version** | `0.750.0.7502041` |
-| **Version Hash** | `version-1c723b482cbb4ba4` |
-| **Official Release Notes** | [Release Notes 750](https://create.roblox.com/docs/release-notes/release-notes-750) |
+| **Version** | `0.751.0.7511587` |
+| **Version Hash** | `version-9b2d1d8c74404035` |
+| **Official Release Notes** | [Release Notes 751](https://create.roblox.com/docs/release-notes/release-notes-751) |
 
 ---
 
 ## Changelog
 
-* Update Class [DataModelDiff](https://create.roblox.com/docs/reference/engine/classes/DataModelDiff) [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable]
-  * Changed the security of Function [DataModelDiff.GetAttributeNames](https://create.roblox.com/docs/reference/engine/classes/DataModelDiff#GetAttributeNames)
-    from: {🔒RobloxScriptSecurity}
-    to: {🔒None}
-  * Changed the security of Function [DataModelDiff.GetChangeType](https://create.roblox.com/docs/reference/engine/classes/DataModelDiff#GetChangeType)
-    from: {🔒RobloxScriptSecurity}
-    to: {🔒None}
-  * Changed the security of Function [DataModelDiff.GetIdentities](https://create.roblox.com/docs/reference/engine/classes/DataModelDiff#GetIdentities)
-    from: {🔒RobloxScriptSecurity}
-    to: {🔒None}
-  * Changed the security of Function [DataModelDiff.GetPropertyNames](https://create.roblox.com/docs/reference/engine/classes/DataModelDiff#GetPropertyNames)
-    from: {🔒RobloxScriptSecurity}
-    to: {🔒None}
-* Update Class [AnimationPlayer](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer) [⬆️Extends: Instance] [🧠Memory: Animation]
-  * Added Property [AnimationPlayer.IsActive](https://create.roblox.com/docs/reference/engine/classes/AnimationPlayer#IsActive): bool [🏷️ Hidden] [🏷️ ReadOnly] [🏷️ NotReplicated] [⚡ThreadSafety: ReadSafe]
+* Added Class [AnimationBinding](https://create.roblox.com/docs/reference/engine/classes/AnimationBinding) {🔒None} [⬆️Extends: Instance] [🧠Memory: Animation]
+  * Added Property [AnimationBinding.SlotName](https://create.roblox.com/docs/reference/engine/classes/AnimationBinding#SlotName) [⚡ThreadSafety: ReadSafe]
+  * Added Property [AnimationBinding.Target](https://create.roblox.com/docs/reference/engine/classes/AnimationBinding#Target) [⚡ThreadSafety: ReadSafe]
 * Update Class [AssetService](https://create.roblox.com/docs/reference/engine/classes/AssetService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [AssetService.ReadImageContentAsync](https://create.roblox.com/docs/reference/engine/classes/AssetService#ReadImageContentAsync) (content: Content) -> buffer [🏷️ Yields]
-* Update Class [AudioAnalyzer](https://create.roblox.com/docs/reference/engine/classes/AudioAnalyzer) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioAnalyzer](https://create.roblox.com/docs/reference/engine/classes/AudioAnalyzer) from `Internal` to `Instances`
-* Update Class [AudioChannelMixer](https://create.roblox.com/docs/reference/engine/classes/AudioChannelMixer) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioChannelMixer](https://create.roblox.com/docs/reference/engine/classes/AudioChannelMixer) from `Internal` to `Instances`
-* Update Class [AudioChannelSplitter](https://create.roblox.com/docs/reference/engine/classes/AudioChannelSplitter) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioChannelSplitter](https://create.roblox.com/docs/reference/engine/classes/AudioChannelSplitter) from `Internal` to `Instances`
-* Update Class [AudioChorus](https://create.roblox.com/docs/reference/engine/classes/AudioChorus) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioChorus](https://create.roblox.com/docs/reference/engine/classes/AudioChorus) from `Internal` to `Instances`
-* Update Class [AudioCompressor](https://create.roblox.com/docs/reference/engine/classes/AudioCompressor) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioCompressor](https://create.roblox.com/docs/reference/engine/classes/AudioCompressor) from `Internal` to `Instances`
-* Update Class [AudioDeviceInput](https://create.roblox.com/docs/reference/engine/classes/AudioDeviceInput) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioDeviceInput](https://create.roblox.com/docs/reference/engine/classes/AudioDeviceInput) from `Internal` to `Instances`
-* Update Class [AudioDeviceOutput](https://create.roblox.com/docs/reference/engine/classes/AudioDeviceOutput) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioDeviceOutput](https://create.roblox.com/docs/reference/engine/classes/AudioDeviceOutput) from `Internal` to `Instances`
-* Update Class [AudioDistortion](https://create.roblox.com/docs/reference/engine/classes/AudioDistortion) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioDistortion](https://create.roblox.com/docs/reference/engine/classes/AudioDistortion) from `Internal` to `Instances`
-* Update Class [AudioEcho](https://create.roblox.com/docs/reference/engine/classes/AudioEcho) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioEcho](https://create.roblox.com/docs/reference/engine/classes/AudioEcho) from `Internal` to `Instances`
+  * Added Function [AssetService.CreatePlatformContentAsync](https://create.roblox.com/docs/reference/engine/classes/AssetService#CreatePlatformContentAsync) (object: Object, assetType: AssetType, options: Dictionary?) -> Content [🏷️ Yields] {🚧AssetCreateUpdate}
 * Update Class [AudioEmitter](https://create.roblox.com/docs/reference/engine/classes/AudioEmitter) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioEmitter](https://create.roblox.com/docs/reference/engine/classes/AudioEmitter) from `Internal` to `Instances`
-* Update Class [AudioEqualizer](https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioEqualizer](https://create.roblox.com/docs/reference/engine/classes/AudioEqualizer) from `Internal` to `Instances`
-* Update Class [AudioFader](https://create.roblox.com/docs/reference/engine/classes/AudioFader) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioFader](https://create.roblox.com/docs/reference/engine/classes/AudioFader) from `Internal` to `Instances`
-* Update Class [AudioFilter](https://create.roblox.com/docs/reference/engine/classes/AudioFilter) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioFilter](https://create.roblox.com/docs/reference/engine/classes/AudioFilter) from `Internal` to `Instances`
-* Update Class [AudioFlanger](https://create.roblox.com/docs/reference/engine/classes/AudioFlanger) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioFlanger](https://create.roblox.com/docs/reference/engine/classes/AudioFlanger) from `Internal` to `Instances`
-* Update Class [AudioGate](https://create.roblox.com/docs/reference/engine/classes/AudioGate) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioGate](https://create.roblox.com/docs/reference/engine/classes/AudioGate) from `Internal` to `Instances`
-* Update Class [AudioLimiter](https://create.roblox.com/docs/reference/engine/classes/AudioLimiter) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioLimiter](https://create.roblox.com/docs/reference/engine/classes/AudioLimiter) from `Internal` to `Instances`
-* Update Class [AudioListener](https://create.roblox.com/docs/reference/engine/classes/AudioListener) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioListener](https://create.roblox.com/docs/reference/engine/classes/AudioListener) from `Internal` to `Instances`
-* Update Class [AudioPitchShifter](https://create.roblox.com/docs/reference/engine/classes/AudioPitchShifter) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioPitchShifter](https://create.roblox.com/docs/reference/engine/classes/AudioPitchShifter) from `Internal` to `Instances`
-* Update Class [AudioPlayer](https://create.roblox.com/docs/reference/engine/classes/AudioPlayer) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioPlayer](https://create.roblox.com/docs/reference/engine/classes/AudioPlayer) from `Internal` to `Instances`
-* Update Class [AudioRecorder](https://create.roblox.com/docs/reference/engine/classes/AudioRecorder) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotBrowsable]
-  * Changed MemoryCategory of Class [AudioRecorder](https://create.roblox.com/docs/reference/engine/classes/AudioRecorder) from `Internal` to `Instances`
-* Update Class [AudioReverb](https://create.roblox.com/docs/reference/engine/classes/AudioReverb) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioReverb](https://create.roblox.com/docs/reference/engine/classes/AudioReverb) from `Internal` to `Instances`
-* Update Class [AudioSpeechToText](https://create.roblox.com/docs/reference/engine/classes/AudioSpeechToText) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioSpeechToText](https://create.roblox.com/docs/reference/engine/classes/AudioSpeechToText) from `Internal` to `Instances`
-  * Added Event [AudioSpeechToText.TranscriptionFinished](https://create.roblox.com/docs/reference/engine/classes/AudioSpeechToText#TranscriptionFinished) {🚧Audio}
-* Update Class [AudioStreamReader](https://create.roblox.com/docs/reference/engine/classes/AudioStreamReader) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotBrowsable]
-  * Changed MemoryCategory of Class [AudioStreamReader](https://create.roblox.com/docs/reference/engine/classes/AudioStreamReader) from `Internal` to `Instances`
-* Update Class [AudioStreamWriter](https://create.roblox.com/docs/reference/engine/classes/AudioStreamWriter) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotBrowsable]
-  * Changed MemoryCategory of Class [AudioStreamWriter](https://create.roblox.com/docs/reference/engine/classes/AudioStreamWriter) from `Internal` to `Instances`
-* Update Class [AudioTextToSpeech](https://create.roblox.com/docs/reference/engine/classes/AudioTextToSpeech) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioTextToSpeech](https://create.roblox.com/docs/reference/engine/classes/AudioTextToSpeech) from `Internal` to `Instances`
-* Update Class [AudioTremolo](https://create.roblox.com/docs/reference/engine/classes/AudioTremolo) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [AudioTremolo](https://create.roblox.com/docs/reference/engine/classes/AudioTremolo) from `Internal` to `Instances`
-* Update Class [AudioWindSynthesizer](https://create.roblox.com/docs/reference/engine/classes/AudioWindSynthesizer) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotBrowsable]
-  * Changed MemoryCategory of Class [AudioWindSynthesizer](https://create.roblox.com/docs/reference/engine/classes/AudioWindSynthesizer) from `Internal` to `Instances`
-* Update Class [AvatarAnimationRules](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Added Property [AvatarAnimationRules.CheerEmoteOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#CheerEmoteOverride): int64 {🚧Read: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Added Property [AvatarAnimationRules.Dance2EmoteOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#Dance2EmoteOverride): int64 {🚧Read: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Added Property [AvatarAnimationRules.Dance3EmoteOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#Dance3EmoteOverride): int64 {🚧Read: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Added Property [AvatarAnimationRules.DanceEmoteOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#DanceEmoteOverride): int64 {🚧Read: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Added Property [AvatarAnimationRules.LaughEmoteOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#LaughEmoteOverride): int64 {🚧Read: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Added Property [AvatarAnimationRules.PointEmoteOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#PointEmoteOverride): int64 {🚧Read: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-  * Added Property [AvatarAnimationRules.WaveEmoteOverride](https://create.roblox.com/docs/reference/engine/classes/AvatarAnimationRules#WaveEmoteOverride): int64 {🚧Read: AvatarAppearance} [⚡ThreadSafety: ReadSafe]
-* Update Class [AvatarSettings](https://create.roblox.com/docs/reference/engine/classes/AvatarSettings) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [AvatarSettings.PublishAsync](https://create.roblox.com/docs/reference/engine/classes/AvatarSettings#PublishAsync) () -> null [🏷️ Yields]
-* Update Class [BranchService](https://create.roblox.com/docs/reference/engine/classes/BranchService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [BranchService.ComputeDiffAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#ComputeDiffAsync) (ancestorUrl: string, sourceUrl: string, uploadUrl: string) -> Dictionary [🏷️ Yields]
-* Update Class [CaptureService](https://create.roblox.com/docs/reference/engine/classes/CaptureService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [CaptureService.ApplySnapshotEnvironment](https://create.roblox.com/docs/reference/engine/classes/CaptureService#ApplySnapshotEnvironment) (snapshot: SceneSnapshot) -> Instance {🚧Capture}
-  * Changed the parameters of Function [CaptureService.CloneForSnapshot](https://create.roblox.com/docs/reference/engine/classes/CaptureService#CloneForSnapshot)
-    from: (instances: Instances, includeNonArchivable: bool = false)
-    to: (instances: Instances, includeNonArchivable: bool = false, includeEnvironment: bool = false, terrainRegion: Region3? = nil)
-  * Added Function [CaptureService.GetTerrainRegionExtents](https://create.roblox.com/docs/reference/engine/classes/CaptureService#GetTerrainRegionExtents) (region: TerrainRegion) -> Dictionary {🚧Capture}
-  * Added Function [CaptureService.HasSnapshot](https://create.roblox.com/docs/reference/engine/classes/CaptureService#HasSnapshot) (capture: Capture) -> bool {🚧Capture}
-  * Added Function [CaptureService.RevertSnapshotEnvironment](https://create.roblox.com/docs/reference/engine/classes/CaptureService#RevertSnapshotEnvironment) (handle: Instance) -> null {🚧Capture}
-  * Added Function [CaptureService.AttachSnapshotAsync](https://create.roblox.com/docs/reference/engine/classes/CaptureService#AttachSnapshotAsync) (capture: Capture, snapshot: SceneSnapshot, extraRoots: Instances) -> bool [🏷️ Yields] {🚧Capture}
-  * Added Function [CaptureService.LoadSnapshotAsync](https://create.roblox.com/docs/reference/engine/classes/CaptureService#LoadSnapshotAsync) (capture: Capture) -> Dictionary [🏷️ Yields] {🚧Capture}
-* Added Class [ComputeFunctionEditingService](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionEditingService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-* Added Class [ComputeFunctionService](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [ComputeFunctionService.Exists](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#Exists)
-  * Added Function [ComputeFunctionService.GetComputeFunctions](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#GetComputeFunctions)
-  * Added Function [ComputeFunctionService.GetPaths](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#GetPaths)
-  * Added Function [ComputeFunctionService.CreateComputeFunctionAsync](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#CreateComputeFunctionAsync) [🏷️ Yields]
-  * Added Function [ComputeFunctionService.MoveAsync](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#MoveAsync) [🏷️ Yields]
-  * Added Function [ComputeFunctionService.RemoveComputeFunctionAsync](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#RemoveComputeFunctionAsync) [🏷️ Yields]
-  * Added Function [ComputeFunctionService.RemovePathAsync](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#RemovePathAsync) [🏷️ Yields]
-  * Added Function [ComputeFunctionService.RenameComputeFunctionAsync](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#RenameComputeFunctionAsync) [🏷️ Yields]
-  * Added Event [ComputeFunctionService.ComputeFunctionAdded](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#ComputeFunctionAdded)
-  * Added Event [ComputeFunctionService.ComputeFunctionChanged](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#ComputeFunctionChanged)
-  * Added Event [ComputeFunctionService.ComputeFunctionRemoved](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#ComputeFunctionRemoved)
-  * Added Event [ComputeFunctionService.FileMoved](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#FileMoved)
-  * Added Event [ComputeFunctionService.FileRemoved](https://create.roblox.com/docs/reference/engine/classes/ComputeFunctionService#FileRemoved)
-* Added Class [CrossDMCommandService](https://create.roblox.com/docs/reference/engine/classes/CrossDMCommandService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [CrossDMCommandService.GetActivePlaceSession](https://create.roblox.com/docs/reference/engine/classes/CrossDMCommandService#GetActivePlaceSession) [🏷️ CustomLuaState]
-  * Added Function [CrossDMCommandService.InstallAsync](https://create.roblox.com/docs/reference/engine/classes/CrossDMCommandService#InstallAsync) [🏷️ CustomLuaState]
-  * Added Function [CrossDMCommandService.Uninstall](https://create.roblox.com/docs/reference/engine/classes/CrossDMCommandService#Uninstall) [🏷️ CustomLuaState]
-  * Added Event [CrossDMCommandService.PlaceSessionClosed](https://create.roblox.com/docs/reference/engine/classes/CrossDMCommandService#PlaceSessionClosed)
-  * Added Event [CrossDMCommandService.PlaceSessionOpened](https://create.roblox.com/docs/reference/engine/classes/CrossDMCommandService#PlaceSessionOpened)
-* Update Class [ExperienceStateRecordingService](https://create.roblox.com/docs/reference/engine/classes/ExperienceStateRecordingService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [ExperienceStateRecordingService.SetPlaybackFramesPerStep](https://create.roblox.com/docs/reference/engine/classes/ExperienceStateRecordingService#SetPlaybackFramesPerStep) (framesPerStep: int) -> null
-* Update Class [GenerationService](https://create.roblox.com/docs/reference/engine/classes/GenerationService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [GenerationService.GetModelGenerationStatus](https://create.roblox.com/docs/reference/engine/classes/GenerationService#GetModelGenerationStatus) (jobIdOrKey: string) -> Dictionary {🚧DynamicGeneration, Assistant}
-  * Added Function [GenerationService.GetGenerationBalanceAsync](https://create.roblox.com/docs/reference/engine/classes/GenerationService#GetGenerationBalanceAsync) () -> string [🏷️ Yields] {🚧DynamicGeneration, Assistant}
-  * Added Function [GenerationService.GetGenerationDetailsAsync](https://create.roblox.com/docs/reference/engine/classes/GenerationService#GetGenerationDetailsAsync) (modelIds: Array, input: Dictionary) -> string [🏷️ Yields] {🚧DynamicGeneration, Assistant}
-  * Added Function [GenerationService.GetGenerationModelSchemaAsync](https://create.roblox.com/docs/reference/engine/classes/GenerationService#GetGenerationModelSchemaAsync) (modelId: string) -> string [🏷️ Yields] {🚧DynamicGeneration, Assistant}
-  * Added Function [GenerationService.ListGenerationModelsAsync](https://create.roblox.com/docs/reference/engine/classes/GenerationService#ListGenerationModelsAsync) (query: Dictionary) -> string [🏷️ Yields] {🚧DynamicGeneration, Assistant}
-  * Added Function [GenerationService.LoadModelGenerationResultAsync](https://create.roblox.com/docs/reference/engine/classes/GenerationService#LoadModelGenerationResultAsync) (jobIdOrKey: string) -> Instance [🏷️ Yields] {🚧DynamicGeneration, Assistant}
-  * Added Function [GenerationService.StartModelGenerationAsync](https://create.roblox.com/docs/reference/engine/classes/GenerationService#StartModelGenerationAsync) (request: Dictionary) -> string [🏷️ Yields] {🚧DynamicGeneration, Assistant}
-* Update Class [TextChannelWindow](https://create.roblox.com/docs/reference/engine/classes/TextChannelWindow) [⬆️Extends: GuiObject] [🧠Memory: Gui]
-  * Added Property [TextChannelWindow.ShowAvatars](https://create.roblox.com/docs/reference/engine/classes/TextChannelWindow#ShowAvatars): bool {🚧Read: UI, Chat | Write: Chat} [⚡ThreadSafety: ReadSafe]
-* Update Class [VideoFrame](https://create.roblox.com/docs/reference/engine/classes/VideoFrame) [⬆️Extends: GuiObject] [🧠Memory: Gui]
-  * Added Property [VideoFrame.InternalVideoUsageLabel](https://create.roblox.com/docs/reference/engine/classes/VideoFrame#InternalVideoUsageLabel): string [🏷️ Hidden] {🚧Read: Audio, UI, InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
-* Update Class [HttpRbxApiService](https://create.roblox.com/docs/reference/engine/classes/HttpRbxApiService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Removed Function HttpRbxApiService.GetDocumentationUrl
-* Update Class [HttpService](https://create.roblox.com/docs/reference/engine/classes/HttpService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Changed the security of Function [HttpService.RequestAccessTokenScopesAsync](https://create.roblox.com/docs/reference/engine/classes/HttpService#RequestAccessTokenScopesAsync)
-    from: {🔒LocalUserSecurity}
-    to: {🔒None}
-  * Changed the capabilities of Function [HttpService.RequestAccessTokenScopesAsync](https://create.roblox.com/docs/reference/engine/classes/HttpService#RequestAccessTokenScopesAsync)
-    from: {🚧None}
-    to: {🚧PluginOrOpenCloud}
-* Added Class [InputDebugService](https://create.roblox.com/docs/reference/engine/classes/InputDebugService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [InputDebugService.GetDeviceStates](https://create.roblox.com/docs/reference/engine/classes/InputDebugService#GetDeviceStates)
-  * Added Function [InputDebugService.GetDevices](https://create.roblox.com/docs/reference/engine/classes/InputDebugService#GetDevices)
-  * Added Function [InputDebugService.SetDeviceMonitoringEnabled](https://create.roblox.com/docs/reference/engine/classes/InputDebugService#SetDeviceMonitoringEnabled)
-* Update Class [InstanceRegistryService](https://create.roblox.com/docs/reference/engine/classes/InstanceRegistryService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Changed the security of Function [InstanceRegistryService.GetIdentity](https://create.roblox.com/docs/reference/engine/classes/InstanceRegistryService#GetIdentity)
+  * Changed ThreadSafety of Function [AudioEmitter.GetWorldCFrame](https://create.roblox.com/docs/reference/engine/classes/AudioEmitter#GetWorldCFrame) from `Unsafe` to `Safe`
+  * Changed the security of Function [AudioEmitter.GetWorldCFrame](https://create.roblox.com/docs/reference/engine/classes/AudioEmitter#GetWorldCFrame)
     from: {🔒RobloxScriptSecurity}
     to: {🔒None}
-  * Changed the capabilities of Function [InstanceRegistryService.GetIdentity](https://create.roblox.com/docs/reference/engine/classes/InstanceRegistryService#GetIdentity)
+* Update Class [AudioListener](https://create.roblox.com/docs/reference/engine/classes/AudioListener) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Changed ThreadSafety of Function [AudioListener.GetWorldCFrame](https://create.roblox.com/docs/reference/engine/classes/AudioListener#GetWorldCFrame) from `Unsafe` to `Safe`
+  * Changed the security of Function [AudioListener.GetWorldCFrame](https://create.roblox.com/docs/reference/engine/classes/AudioListener#GetWorldCFrame)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+* Added Class [AuthService](https://create.roblox.com/docs/reference/engine/classes/AuthService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [AuthService.CanPromptAccountLinkAsync](https://create.roblox.com/docs/reference/engine/classes/AuthService#CanPromptAccountLinkAsync) [🏷️ Yields] {🚧Players, Social}
+  * Added Function [AuthService.PromptAccountLinkAsync](https://create.roblox.com/docs/reference/engine/classes/AuthService#PromptAccountLinkAsync) [🏷️ Yields] {🚧Players, Social}
+* Update Class [StarterGui](https://create.roblox.com/docs/reference/engine/classes/StarterGui) [⬆️Extends: BasePlayerGui] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Changed the capabilities of Property [StarterGui.VirtualCursorMode](https://create.roblox.com/docs/reference/engine/classes/StarterGui#VirtualCursorMode)
+    from: {🚧Read: UI}
+    to: {🚧Read: UI, PluginOrOpenCloud | Write: PluginOrOpenCloud}
+* Update Class [WrapLayer](https://create.roblox.com/docs/reference/engine/classes/WrapLayer) [⬆️Extends: BaseWrap] [🧠Memory: Instances]
+  * Added Function [WrapLayer.BeginReferenceFaceBindingPreview](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#BeginReferenceFaceBindingPreview) () -> int {🚧AvatarAppearance}
+  * Added Function [WrapLayer.CancelReferenceFaceBindingPreview](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#CancelReferenceFaceBindingPreview) (previewToken: int) -> bool {🚧AvatarAppearance}
+  * Added Function [WrapLayer.PreviewReferenceFaceBindingBatch](https://create.roblox.com/docs/reference/engine/classes/WrapLayer#PreviewReferenceFaceBindingBatch) (previewToken: int, operations: Array) -> bool {🚧AvatarAppearance}
+* Update Class [BranchService](https://create.roblox.com/docs/reference/engine/classes/BranchService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Property [BranchService.MergeProtocolVersion](https://create.roblox.com/docs/reference/engine/classes/BranchService#MergeProtocolVersion): int [🏷️ Hidden] [⚡ThreadSafety: ReadSafe]
+  * Added Function [BranchService.CancelMerge](https://create.roblox.com/docs/reference/engine/classes/BranchService#CancelMerge) () -> null {🚧Assistant}
+  * Changed the security of Function [BranchService.CompleteMerge](https://create.roblox.com/docs/reference/engine/classes/BranchService#CompleteMerge)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.CompleteMerge](https://create.roblox.com/docs/reference/engine/classes/BranchService#CompleteMerge)
     from: {🚧None}
-    to: {🚧PluginOrOpenCloud}
-* Update Class [Lighting](https://create.roblox.com/docs/reference/engine/classes/Lighting) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Property [Lighting.AmbientOcclusionIntensity](https://create.roblox.com/docs/reference/engine/classes/Lighting#AmbientOcclusionIntensity): float {🚧Read: Environment} [⚡ThreadSafety: ReadSafe]
-* Added Class [LinkedInstanceService](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [LinkedInstanceService.GetLinkedInstances](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#GetLinkedInstances) {🚧PluginOrOpenCloud}
-  * Added Function [LinkedInstanceService.GetOverrides](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#GetOverrides) {🚧PluginOrOpenCloud}
-  * Added Function [LinkedInstanceService.IsLinked](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#IsLinked) {🚧PluginOrOpenCloud}
-  * Added Function [LinkedInstanceService.Unlink](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#Unlink) {🚧PluginOrOpenCloud}
-  * Added Function [LinkedInstanceService.RevertAttributeOverridesAsync](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#RevertAttributeOverridesAsync) [🏷️ Yields] {🚧PluginOrOpenCloud}
-  * Added Function [LinkedInstanceService.RevertInstanceOverridesAsync](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#RevertInstanceOverridesAsync) [🏷️ Yields] {🚧PluginOrOpenCloud}
-  * Added Function [LinkedInstanceService.RevertPackageOverridesAsync](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#RevertPackageOverridesAsync) [🏷️ Yields] {🚧PluginOrOpenCloud}
-  * Added Function [LinkedInstanceService.RevertPropertyOverridesAsync](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#RevertPropertyOverridesAsync) [🏷️ Yields] {🚧PluginOrOpenCloud}
-  * Added Event [LinkedInstanceService.OverrideStateChanged](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#OverrideStateChanged) {🚧PluginOrOpenCloud}
-  * Added Event [LinkedInstanceService.OverridesCleared](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#OverridesCleared) {🚧PluginOrOpenCloud}
-* Added Class [LoadedFileService](https://create.roblox.com/docs/reference/engine/classes/LoadedFileService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [LoadedFileService.CompressImageAsync](https://create.roblox.com/docs/reference/engine/classes/LoadedFileService#CompressImageAsync) [🏷️ Yields]
+    to: {🚧Assistant}
+  * Added Function [BranchService.FindInstanceByIdentity](https://create.roblox.com/docs/reference/engine/classes/BranchService#FindInstanceByIdentity) (identity: ScopedInstanceIdentity) -> Instance {🚧Assistant}
+  * Changed the security of Function [BranchService.GetInstanceConflicts](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetInstanceConflicts)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.GetInstanceConflicts](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetInstanceConflicts)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the security of Function [BranchService.GetMergeChanges](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeChanges)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.GetMergeChanges](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeChanges)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the security of Function [BranchService.GetMergeResolution](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeResolution)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.GetMergeResolution](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeResolution)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Added Function [BranchService.GetMergeSideEffectChanges](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeSideEffectChanges) () -> DataModelDiff
+  * Changed the security of Function [BranchService.GetMergeStatus](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeStatus)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.GetMergeStatus](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeStatus)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the security of Function [BranchService.SetMergeResolution](https://create.roblox.com/docs/reference/engine/classes/BranchService#SetMergeResolution)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.SetMergeResolution](https://create.roblox.com/docs/reference/engine/classes/BranchService#SetMergeResolution)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the security of Function [BranchService.ArchiveBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#ArchiveBranchAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.ArchiveBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#ArchiveBranchAsync)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the parameters of Function [BranchService.CreateBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#CreateBranchAsync)
+    from: (sourcePlaceId: int64, sourceVersionNumber: int64, name: string)
+    to: (sourcePlaceId: int64, sourceVersionNumber: int64?, name: string)
+  * Changed the security of Function [BranchService.CreateBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#CreateBranchAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.CreateBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#CreateBranchAsync)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the security of Function [BranchService.GetBranchesAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetBranchesAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.GetBranchesAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetBranchesAsync)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Added Function [BranchService.GetMergeDetailsAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeDetailsAsync) (identities: Array, maxValueBytes: int?) -> Array [🏷️ Yields] {🚧Assistant}
+  * Added Function [BranchService.GetMergeSideCopyAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#GetMergeSideCopyAsync) (identity: ScopedInstanceIdentity, side: MergeResolution) -> Instance [🏷️ Yields] {🚧Assistant}
+  * Changed the security of Function [BranchService.RestoreBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#RestoreBranchAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.RestoreBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#RestoreBranchAsync)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the security of Function [BranchService.StartMergeAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#StartMergeAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.StartMergeAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#StartMergeAsync)
+    from: {🚧None}
+    to: {🚧Assistant}
+  * Changed the security of Function [BranchService.UpdateBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#UpdateBranchAsync)
+    from: {🔒RobloxScriptSecurity}
+    to: {🔒None}
+  * Changed the capabilities of Function [BranchService.UpdateBranchAsync](https://create.roblox.com/docs/reference/engine/classes/BranchService#UpdateBranchAsync)
+    from: {🚧None}
+    to: {🚧Assistant}
+* Update Class [CaptureService](https://create.roblox.com/docs/reference/engine/classes/CaptureService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Function [CaptureService.SaveScreenshotCaptureWithId](https://create.roblox.com/docs/reference/engine/classes/CaptureService#SaveScreenshotCaptureWithId) (additionalInfo: string = ) -> int64 {🚧Capture}
+* Update Class [DeferredAssetManagerService](https://create.roblox.com/docs/reference/engine/classes/DeferredAssetManagerService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [DeferredAssetManagerService.SetSwitchToGameHeld](https://create.roblox.com/docs/reference/engine/classes/DeferredAssetManagerService#SetSwitchToGameHeld) (held: bool) -> null
+* Update Class [ExperienceStateCaptureService](https://create.roblox.com/docs/reference/engine/classes/ExperienceStateCaptureService) [⬆️Extends: Instance] [🧠Memory: Internal] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Property [ExperienceStateCaptureService.AnimatedImageLabelSelectionEnabled](https://create.roblox.com/docs/reference/engine/classes/ExperienceStateCaptureService#AnimatedImageLabelSelectionEnabled): bool [🏷️ Hidden] [🏷️ NotReplicated] [⚡ThreadSafety: ReadSafe]
+* Update Class [FaceControls](https://create.roblox.com/docs/reference/engine/classes/FaceControls) [⬆️Extends: Instance] [🧠Memory: Animation]
+  * Added Function [FaceControls.GetStaticFacialPose](https://create.roblox.com/docs/reference/engine/classes/FaceControls#GetStaticFacialPose) () -> FaceControls {🚧Animation, PluginOrOpenCloud}
+  * Added Function [FaceControls.SetStaticFacialPose](https://create.roblox.com/docs/reference/engine/classes/FaceControls#SetStaticFacialPose) (pose: Instance) -> null {🚧Animation, PluginOrOpenCloud}
+* Update Class [InstanceFileSyncService](https://create.roblox.com/docs/reference/engine/classes/InstanceFileSyncService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [InstanceFileSyncService.ResumeSyncAsync](https://create.roblox.com/docs/reference/engine/classes/InstanceFileSyncService#ResumeSyncAsync) (instance: Instance, conflictResolution: SyncConflictResolution = Abort) -> string [🏷️ Yields] {🚧PluginOrOpenCloud}
+  * Added Function [InstanceFileSyncService.StartSyncAsync](https://create.roblox.com/docs/reference/engine/classes/InstanceFileSyncService#StartSyncAsync) (instance: Instance, path: string, conflictResolution: SyncConflictResolution = Abort) -> string [🏷️ Yields] {🚧PluginOrOpenCloud}
+  * Added Function [InstanceFileSyncService.StopSyncAsync](https://create.roblox.com/docs/reference/engine/classes/InstanceFileSyncService#StopSyncAsync) (instance: Instance) -> null [🏷️ Yields] {🚧PluginOrOpenCloud}
+* Update Class [LinkedInstanceService](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [LinkedInstanceService.PublishToAssetAsync](https://create.roblox.com/docs/reference/engine/classes/LinkedInstanceService#PublishToAssetAsync) (root: Instance, options: Dictionary = nil) -> Content [🏷️ Yields] {🚧PluginOrOpenCloud}
+* Update Class [MarketplaceService](https://create.roblox.com/docs/reference/engine/classes/MarketplaceService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Event [MarketplaceService.PromptRobuxTransferSubscriptionUpsellRequestedV2](https://create.roblox.com/docs/reference/engine/classes/MarketplaceService#PromptRobuxTransferSubscriptionUpsellRequestedV2)
+* Update Class [MaterialService](https://create.roblox.com/docs/reference/engine/classes/MaterialService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Added Function [MaterialService.SetUse2022Materials](https://create.roblox.com/docs/reference/engine/classes/MaterialService#SetUse2022Materials) (enabled: bool) -> null {🚧Material, PluginOrOpenCloud}
+* Update Class [ModelInfoService](https://create.roblox.com/docs/reference/engine/classes/ModelInfoService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [ModelInfoService.GetSlimEligibilityProblems](https://create.roblox.com/docs/reference/engine/classes/ModelInfoService#GetSlimEligibilityProblems) (model: Model) -> Array
+* Update Class [NavigationGenerator](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [NavigationGenerator.CFrame](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#CFrame): CFrame {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationGenerator.Enabled](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#Enabled): bool {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationGenerator.GenerationScope](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#GenerationScope): NavigationGenerationScope {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationGenerator.Position](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#Position): Vector3 [🏷️ NotReplicated] {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationGenerator.Radius](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#Radius): int {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationGenerator.WorldCFrame](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#WorldCFrame): CFrame [🏷️ NotReplicated] {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationGenerator.WorldPosition](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#WorldPosition): Vector3 [🏷️ NotReplicated] {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Function [NavigationGenerator.AddNavigationMeshConfiguration](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#AddNavigationMeshConfiguration) (configuration: NavigationMeshConfiguration) -> null {🚧InternalTest}
+  * Added Function [NavigationGenerator.RemoveNavigationMeshConfiguration](https://create.roblox.com/docs/reference/engine/classes/NavigationGenerator#RemoveNavigationMeshConfiguration) (configuration: NavigationMeshConfiguration) -> null {🚧InternalTest}
+* Update Class [NavigationLink](https://create.roblox.com/docs/reference/engine/classes/NavigationLink) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [NavigationLink.Bidirectional](https://create.roblox.com/docs/reference/engine/classes/NavigationLink#Bidirectional): bool {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationLink.EndAttachment](https://create.roblox.com/docs/reference/engine/classes/NavigationLink#EndAttachment): Attachment {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationLink.Label](https://create.roblox.com/docs/reference/engine/classes/NavigationLink#Label): string {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationLink.StartAttachment](https://create.roblox.com/docs/reference/engine/classes/NavigationLink#StartAttachment): Attachment {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationLink.TraversalType](https://create.roblox.com/docs/reference/engine/classes/NavigationLink#TraversalType): string {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+* Added Class [NavigationMeshConfiguration](https://create.roblox.com/docs/reference/engine/classes/NavigationMeshConfiguration) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [NavigationMeshConfiguration.AgentHeight](https://create.roblox.com/docs/reference/engine/classes/NavigationMeshConfiguration#AgentHeight) {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationMeshConfiguration.AgentMaxSlopeAngle](https://create.roblox.com/docs/reference/engine/classes/NavigationMeshConfiguration#AgentMaxSlopeAngle) {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationMeshConfiguration.AgentMaxStepHeight](https://create.roblox.com/docs/reference/engine/classes/NavigationMeshConfiguration#AgentMaxStepHeight) {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationMeshConfiguration.AgentRadius](https://create.roblox.com/docs/reference/engine/classes/NavigationMeshConfiguration#AgentRadius) {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationMeshConfiguration.SupportedMaterials](https://create.roblox.com/docs/reference/engine/classes/NavigationMeshConfiguration#SupportedMaterials) {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+* Update Class [NavigationModifier](https://create.roblox.com/docs/reference/engine/classes/NavigationModifier) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Added Property [NavigationModifier.ClearanceScale](https://create.roblox.com/docs/reference/engine/classes/NavigationModifier#ClearanceScale): float {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationModifier.Label](https://create.roblox.com/docs/reference/engine/classes/NavigationModifier#Label): string {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationModifier.Mode](https://create.roblox.com/docs/reference/engine/classes/NavigationModifier#Mode): NavigationModifierMode {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+* Added Class [NavigationPathFollower](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
+  * Added Property [NavigationPathFollower.AutoGenerateNavigation](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#AutoGenerateNavigation) {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [NavigationPathFollower.Status](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#Status) [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Function [NavigationPathFollower.AllowAllTraversalTypes](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#AllowAllTraversalTypes) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.EnterLink](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#EnterLink) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.ExitLink](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#ExitLink) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.GetNextPosition](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#GetNextPosition) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.GetNextWaypoint](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#GetNextWaypoint) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.GetPreviousWaypoint](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#GetPreviousWaypoint) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.Reset](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#Reset) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.SetAllowedTraversalTypes](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#SetAllowedTraversalTypes) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.SetCosts](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#SetCosts) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.SetDestination](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#SetDestination) {🚧InternalTest}
+  * Added Function [NavigationPathFollower.Update](https://create.roblox.com/docs/reference/engine/classes/NavigationPathFollower#Update) {🚧InternalTest}
+* Update Class [NavigationService](https://create.roblox.com/docs/reference/engine/classes/NavigationService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [NavigationService.CreatePathFollower](https://create.roblox.com/docs/reference/engine/classes/NavigationService#CreatePathFollower) (options: Dictionary = nil) -> NavigationPathFollower {🚧InternalTest}
+  * Added Function [NavigationService.ProjectToNavMesh](https://create.roblox.com/docs/reference/engine/classes/NavigationService#ProjectToNavMesh) (position: Vector3, options: Dictionary = nil) -> Vector3? {🚧InternalTest}
+  * Added Function [NavigationService.SnapToNavMesh](https://create.roblox.com/docs/reference/engine/classes/NavigationService#SnapToNavMesh) (position: Vector3, options: Dictionary = nil) -> Vector3? {🚧InternalTest}
+  * Added Function [NavigationService.FindPathAsync](https://create.roblox.com/docs/reference/engine/classes/NavigationService#FindPathAsync) (start: Vector3, destination: Vector3, options: Dictionary = nil) -> Dictionary [🏷️ Yields] {🚧InternalTest}
+* Update Class [Terrain](https://create.roblox.com/docs/reference/engine/classes/Terrain) [⬆️Extends: BasePart] [🧠Memory: Instances] [🏷️ NotCreatable]
+  * Added Function [Terrain.AnnounceExpandedTerrainRestart](https://create.roblox.com/docs/reference/engine/classes/Terrain#AnnounceExpandedTerrainRestart) (disconnectAt: double) -> null {🚧Environment}
+  * Added Function [Terrain.CancelExpandedTerrainRestart](https://create.roblox.com/docs/reference/engine/classes/Terrain#CancelExpandedTerrainRestart) () -> null {🚧Environment}
+  * Added Event [Terrain.ExpandedTerrainRestartAnnounced](https://create.roblox.com/docs/reference/engine/classes/Terrain#ExpandedTerrainRestartAnnounced) {🚧Environment}
+  * Added Event [Terrain.ExpandedTerrainRestartCancelled](https://create.roblox.com/docs/reference/engine/classes/Terrain#ExpandedTerrainRestartCancelled) {🚧Environment}
+  * Changed the parameters of Event [Terrain.GridBackendReloadRequired](https://create.roblox.com/docs/reference/engine/classes/Terrain#GridBackendReloadRequired)
+    from: (wouldUseNewGrid: bool)
+    to: (wouldUseNewGrid: bool, previousExpandedTerrain: RolloutState)
+  * Added Event [Terrain.ServerExpandedTerrainRestartAnnouncementRequested](https://create.roblox.com/docs/reference/engine/classes/Terrain#ServerExpandedTerrainRestartAnnouncementRequested) {🚧Environment}
+  * Added Event [Terrain.ServerExpandedTerrainRestartCancellationRequested](https://create.roblox.com/docs/reference/engine/classes/Terrain#ServerExpandedTerrainRestartCancellationRequested) {🚧Environment}
 * Update Class [PermissionsService](https://create.roblox.com/docs/reference/engine/classes/PermissionsService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [PermissionsService.GetFileAccessGrantsAsync](https://create.roblox.com/docs/reference/engine/classes/PermissionsService#GetFileAccessGrantsAsync) () -> Array [🏷️ Yields]
-  * Added Function [PermissionsService.RemoveFileAccessGrantAsync](https://create.roblox.com/docs/reference/engine/classes/PermissionsService#RemoveFileAccessGrantAsync) (pluginId: string, path: string) -> bool [🏷️ Yields]
-  * Added Event [PermissionsService.PermissionsChanged](https://create.roblox.com/docs/reference/engine/classes/PermissionsService#PermissionsChanged)
+  * Added Function [PermissionsService.GetAgentFileAccessGrantsAsync](https://create.roblox.com/docs/reference/engine/classes/PermissionsService#GetAgentFileAccessGrantsAsync) () -> Array [🏷️ Yields]
+* Update Class [PhysicsSettings](https://create.roblox.com/docs/reference/engine/classes/PhysicsSettings) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Property [PhysicsSettings.CollisionGeomColorByMemory](https://create.roblox.com/docs/reference/engine/classes/PhysicsSettings#CollisionGeomColorByMemory): bool [⚡ThreadSafety: ReadSafe]
 * Update Class [PlaceSettings](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [PlaceSettings.GetAnimationClipsMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetAnimationClipsMode) () -> AvatarSettingsAnimationClipsMode {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetAppearanceMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetAppearanceMode) () -> AvatarSettingsAppearanceMode {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetAvatarType](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetAvatarType) () -> GameAvatarType {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomAccessoryMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomAccessoryMode) () -> AvatarSettingsCustomAccessoryMode {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomBackAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomBackAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomBackAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomBackAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomBodyTypeScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomBodyTypeScale) () -> NumberRange {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClassicPantsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClassicPantsAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClassicPantsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClassicPantsAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClassicShirtsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClassicShirtsAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClassicShirtsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClassicShirtsAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClassicTShirtsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClassicTShirtsAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClassicTShirtsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClassicTShirtsAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClimbAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClimbAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClimbAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClimbAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomClothingMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomClothingMode) () -> AvatarSettingsCustomClothingMode {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomDressSkirtAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomDressSkirtAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomDressSkirtAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomDressSkirtAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomEyebrowEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomEyebrowEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomEyebrowId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomEyebrowId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomEyelashEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomEyelashEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomEyelashId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomEyelashId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFaceAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFaceAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFaceAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFaceAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFaceEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFaceEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFaceId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFaceId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFallAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFallAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFallAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFallAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFrontAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFrontAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomFrontAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomFrontAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHairAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHairAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHairAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHairAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHeadAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHeadAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHeadAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHeadAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHeadEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHeadEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHeadId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHeadId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHeadScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHeadScale) () -> NumberRange {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHeight](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHeight) () -> NumberRange {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomHeightScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomHeightScale) () -> NumberRange {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomIdleAlt1AnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomIdleAlt1AnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomIdleAlt1AnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomIdleAlt1AnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomIdleAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomIdleAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomIdleAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomIdleAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomJacketAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomJacketAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomJacketAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomJacketAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomJumpAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomJumpAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomJumpAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomJumpAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomLeftArmEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomLeftArmEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomLeftArmId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomLeftArmId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomLeftLegEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomLeftLegEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomLeftLegId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomLeftLegId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomLeftShoesAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomLeftShoesAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomLeftShoesAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomLeftShoesAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomMoodEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomMoodEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomMoodId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomMoodId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomNeckAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomNeckAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomNeckAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomNeckAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomPantsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomPantsAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomPantsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomPantsAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomProportionsScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomProportionsScale) () -> NumberRange {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRightArmEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRightArmEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRightArmId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRightArmId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRightLegEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRightLegEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRightLegId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRightLegId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRightShoesAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRightShoesAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRightShoesAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRightShoesAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRunAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRunAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomRunAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomRunAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomShirtAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomShirtAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomShirtAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomShirtAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomShortsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomShortsAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomShortsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomShortsAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomShoulderAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomShoulderAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomShoulderAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomShoulderAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomSweaterAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomSweaterAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomSweaterAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomSweaterAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomSwimAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomSwimAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomSwimAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomSwimAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomSwimIdleAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomSwimIdleAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomSwimIdleAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomSwimIdleAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomTShirtAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomTShirtAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomTShirtAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomTShirtAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomTorsoEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomTorsoEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomTorsoId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomTorsoId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomWaistAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomWaistAccessoryEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomWaistAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomWaistAccessoryId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomWalkAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomWalkAnimationEnabled) () -> bool {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomWalkAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomWalkAnimationId) () -> int64 {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetCustomWidthScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetCustomWidthScale) () -> NumberRange {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.GetHitAndTouchDetectionMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetHitAndTouchDetectionMode) () -> AvatarSettingsHitAndTouchDetectionMode {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.PublishToExperience](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#PublishToExperience) () -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetAnimationClipsMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetAnimationClipsMode) (animationClipsMode: AvatarSettingsAnimationClipsMode) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetAppearanceMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetAppearanceMode) (appearanceMode: AvatarSettingsAppearanceMode) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetAvatarType](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetAvatarType) (avatarType: GameAvatarType) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomAccessoryMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomAccessoryMode) (customAccessoryMode: AvatarSettingsCustomAccessoryMode) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomBackAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomBackAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomBackAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomBackAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomBodyTypeScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomBodyTypeScale) (value: NumberRange) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClassicPantsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClassicPantsAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClassicPantsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClassicPantsAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClassicShirtsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClassicShirtsAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClassicShirtsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClassicShirtsAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClassicTShirtsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClassicTShirtsAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClassicTShirtsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClassicTShirtsAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClimbAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClimbAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClimbAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClimbAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomClothingMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomClothingMode) (customClothingMode: AvatarSettingsCustomClothingMode) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomDressSkirtAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomDressSkirtAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomDressSkirtAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomDressSkirtAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomEyebrowEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomEyebrowEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomEyebrowId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomEyebrowId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomEyelashEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomEyelashEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomEyelashId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomEyelashId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFaceAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFaceAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFaceAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFaceAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFaceEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFaceEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFaceId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFaceId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFallAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFallAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFallAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFallAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFrontAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFrontAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomFrontAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomFrontAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHairAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHairAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHairAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHairAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHeadAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHeadAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHeadAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHeadAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHeadEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHeadEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHeadId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHeadId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHeadScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHeadScale) (value: NumberRange) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHeight](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHeight) (value: NumberRange) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomHeightScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomHeightScale) (value: NumberRange) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomIdleAlt1AnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomIdleAlt1AnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomIdleAlt1AnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomIdleAlt1AnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomIdleAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomIdleAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomIdleAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomIdleAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomJacketAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomJacketAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomJacketAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomJacketAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomJumpAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomJumpAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomJumpAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomJumpAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomLeftArmEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomLeftArmEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomLeftArmId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomLeftArmId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomLeftLegEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomLeftLegEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomLeftLegId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomLeftLegId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomLeftShoesAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomLeftShoesAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomLeftShoesAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomLeftShoesAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomMoodEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomMoodEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomMoodId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomMoodId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomNeckAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomNeckAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomNeckAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomNeckAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomPantsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomPantsAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomPantsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomPantsAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomProportionsScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomProportionsScale) (value: NumberRange) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRightArmEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRightArmEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRightArmId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRightArmId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRightLegEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRightLegEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRightLegId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRightLegId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRightShoesAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRightShoesAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRightShoesAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRightShoesAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRunAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRunAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomRunAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomRunAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomShirtAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomShirtAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomShirtAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomShirtAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomShortsAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomShortsAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomShortsAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomShortsAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomShoulderAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomShoulderAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomShoulderAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomShoulderAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomSweaterAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomSweaterAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomSweaterAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomSweaterAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomSwimAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomSwimAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomSwimAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomSwimAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomSwimIdleAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomSwimIdleAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomSwimIdleAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomSwimIdleAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomTShirtAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomTShirtAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomTShirtAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomTShirtAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomTorsoEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomTorsoEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomTorsoId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomTorsoId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomWaistAccessoryEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomWaistAccessoryEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomWaistAccessoryId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomWaistAccessoryId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomWalkAnimationEnabled](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomWalkAnimationEnabled) (enabled: bool) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomWalkAnimationId](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomWalkAnimationId) (assetId: int64) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetCustomWidthScale](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetCustomWidthScale) (value: NumberRange) -> null {🚧PluginOrOpenCloud}
-  * Added Function [PlaceSettings.SetHitAndTouchDetectionMode](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetHitAndTouchDetectionMode) (hitAndTouchDetectionMode: AvatarSettingsHitAndTouchDetectionMode) -> null {🚧PluginOrOpenCloud}
-* Update Class [Player](https://create.roblox.com/docs/reference/engine/classes/Player) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Added Property [Player.Presence](https://create.roblox.com/docs/reference/engine/classes/Player#Presence): PlayerPresence {🚧Read: Players} [⚡ThreadSafety: ReadSafe]
-* Update Class [PlayerEmulatorService](https://create.roblox.com/docs/reference/engine/classes/PlayerEmulatorService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Property [PlayerEmulatorService.PrerollAdEnabled](https://create.roblox.com/docs/reference/engine/classes/PlayerEmulatorService#PrerollAdEnabled): bool [🏷️ Hidden] [🏷️ NotReplicated] [⚡ThreadSafety: ReadSafe]
-* Update Class [Players](https://create.roblox.com/docs/reference/engine/classes/Players) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [Players.IsAdPlaying](https://create.roblox.com/docs/reference/engine/classes/Players#IsAdPlaying) () -> bool {🚧Players}
-  * Added Event [Players.AdPlayingChanged](https://create.roblox.com/docs/reference/engine/classes/Players#AdPlayingChanged) {🚧Players}
-* Update Class [ProximityPrompt](https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Added Property [ProximityPrompt.CollisionGroup](https://create.roblox.com/docs/reference/engine/classes/ProximityPrompt#CollisionGroup): string {🚧Read: UI, Input} [⚡ThreadSafety: ReadSafe]
+  * Added Function [PlaceSettings.GetEnableClimbing](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableClimbing) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableCrouching](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableCrouching) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableFallingDown](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableFallingDown) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableGettingUp](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableGettingUp) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableJumping](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableJumping) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableRunning](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableRunning) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableSitting](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableSitting) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableSprinting](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableSprinting) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableSwimming](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableSwimming) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.GetEnableTurning](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#GetEnableTurning) () -> bool {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableClimbing](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableClimbing) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableCrouching](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableCrouching) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableFallingDown](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableFallingDown) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableGettingUp](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableGettingUp) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableJumping](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableJumping) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableRunning](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableRunning) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableSitting](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableSitting) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableSprinting](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableSprinting) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableSwimming](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableSwimming) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Added Function [PlaceSettings.SetEnableTurning](https://create.roblox.com/docs/reference/engine/classes/PlaceSettings#SetEnableTurning) (enabled: bool) -> null {🚧PluginOrOpenCloud}
+  * Removed Function PlaceSettings.GetAnimationClipsMode
+  * Removed Function PlaceSettings.GetAppearanceMode
+  * Removed Function PlaceSettings.GetAvatarType
+  * Removed Function PlaceSettings.GetCustomAccessoryMode
+  * Removed Function PlaceSettings.GetCustomBackAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomBackAccessoryId
+  * Removed Function PlaceSettings.GetCustomClassicPantsAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomClassicPantsAccessoryId
+  * Removed Function PlaceSettings.GetCustomClassicShirtsAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomClassicShirtsAccessoryId
+  * Removed Function PlaceSettings.GetCustomClassicTShirtsAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomClassicTShirtsAccessoryId
+  * Removed Function PlaceSettings.GetCustomClimbAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomClimbAnimationId
+  * Removed Function PlaceSettings.GetCustomClothingMode
+  * Removed Function PlaceSettings.GetCustomDressSkirtAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomDressSkirtAccessoryId
+  * Removed Function PlaceSettings.GetCustomEyebrowEnabled
+  * Removed Function PlaceSettings.GetCustomEyebrowId
+  * Removed Function PlaceSettings.GetCustomEyelashEnabled
+  * Removed Function PlaceSettings.GetCustomEyelashId
+  * Removed Function PlaceSettings.GetCustomFaceAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomFaceAccessoryId
+  * Removed Function PlaceSettings.GetCustomFaceEnabled
+  * Removed Function PlaceSettings.GetCustomFaceId
+  * Removed Function PlaceSettings.GetCustomFallAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomFallAnimationId
+  * Removed Function PlaceSettings.GetCustomFrontAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomFrontAccessoryId
+  * Removed Function PlaceSettings.GetCustomHairAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomHairAccessoryId
+  * Removed Function PlaceSettings.GetCustomHeadAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomHeadAccessoryId
+  * Removed Function PlaceSettings.GetCustomHeadEnabled
+  * Removed Function PlaceSettings.GetCustomHeadId
+  * Removed Function PlaceSettings.GetCustomIdleAlt1AnimationEnabled
+  * Removed Function PlaceSettings.GetCustomIdleAlt1AnimationId
+  * Removed Function PlaceSettings.GetCustomIdleAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomIdleAnimationId
+  * Removed Function PlaceSettings.GetCustomJacketAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomJacketAccessoryId
+  * Removed Function PlaceSettings.GetCustomJumpAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomJumpAnimationId
+  * Removed Function PlaceSettings.GetCustomLeftArmEnabled
+  * Removed Function PlaceSettings.GetCustomLeftArmId
+  * Removed Function PlaceSettings.GetCustomLeftLegEnabled
+  * Removed Function PlaceSettings.GetCustomLeftLegId
+  * Removed Function PlaceSettings.GetCustomLeftShoesAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomLeftShoesAccessoryId
+  * Removed Function PlaceSettings.GetCustomMoodEnabled
+  * Removed Function PlaceSettings.GetCustomMoodId
+  * Removed Function PlaceSettings.GetCustomNeckAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomNeckAccessoryId
+  * Removed Function PlaceSettings.GetCustomPantsAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomPantsAccessoryId
+  * Removed Function PlaceSettings.GetCustomRightArmEnabled
+  * Removed Function PlaceSettings.GetCustomRightArmId
+  * Removed Function PlaceSettings.GetCustomRightLegEnabled
+  * Removed Function PlaceSettings.GetCustomRightLegId
+  * Removed Function PlaceSettings.GetCustomRightShoesAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomRightShoesAccessoryId
+  * Removed Function PlaceSettings.GetCustomRunAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomRunAnimationId
+  * Removed Function PlaceSettings.GetCustomShirtAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomShirtAccessoryId
+  * Removed Function PlaceSettings.GetCustomShortsAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomShortsAccessoryId
+  * Removed Function PlaceSettings.GetCustomShoulderAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomShoulderAccessoryId
+  * Removed Function PlaceSettings.GetCustomSweaterAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomSweaterAccessoryId
+  * Removed Function PlaceSettings.GetCustomSwimAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomSwimAnimationId
+  * Removed Function PlaceSettings.GetCustomSwimIdleAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomSwimIdleAnimationId
+  * Removed Function PlaceSettings.GetCustomTShirtAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomTShirtAccessoryId
+  * Removed Function PlaceSettings.GetCustomTorsoEnabled
+  * Removed Function PlaceSettings.GetCustomTorsoId
+  * Removed Function PlaceSettings.GetCustomWaistAccessoryEnabled
+  * Removed Function PlaceSettings.GetCustomWaistAccessoryId
+  * Removed Function PlaceSettings.GetCustomWalkAnimationEnabled
+  * Removed Function PlaceSettings.GetCustomWalkAnimationId
+  * Removed Function PlaceSettings.SetAnimationClipsMode
+  * Removed Function PlaceSettings.SetAppearanceMode
+  * Removed Function PlaceSettings.SetAvatarType
+  * Removed Function PlaceSettings.SetCustomAccessoryMode
+  * Removed Function PlaceSettings.SetCustomBackAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomBackAccessoryId
+  * Removed Function PlaceSettings.SetCustomClassicPantsAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomClassicPantsAccessoryId
+  * Removed Function PlaceSettings.SetCustomClassicShirtsAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomClassicShirtsAccessoryId
+  * Removed Function PlaceSettings.SetCustomClassicTShirtsAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomClassicTShirtsAccessoryId
+  * Removed Function PlaceSettings.SetCustomClimbAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomClimbAnimationId
+  * Removed Function PlaceSettings.SetCustomClothingMode
+  * Removed Function PlaceSettings.SetCustomDressSkirtAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomDressSkirtAccessoryId
+  * Removed Function PlaceSettings.SetCustomEyebrowEnabled
+  * Removed Function PlaceSettings.SetCustomEyebrowId
+  * Removed Function PlaceSettings.SetCustomEyelashEnabled
+  * Removed Function PlaceSettings.SetCustomEyelashId
+  * Removed Function PlaceSettings.SetCustomFaceAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomFaceAccessoryId
+  * Removed Function PlaceSettings.SetCustomFaceEnabled
+  * Removed Function PlaceSettings.SetCustomFaceId
+  * Removed Function PlaceSettings.SetCustomFallAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomFallAnimationId
+  * Removed Function PlaceSettings.SetCustomFrontAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomFrontAccessoryId
+  * Removed Function PlaceSettings.SetCustomHairAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomHairAccessoryId
+  * Removed Function PlaceSettings.SetCustomHeadAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomHeadAccessoryId
+  * Removed Function PlaceSettings.SetCustomHeadEnabled
+  * Removed Function PlaceSettings.SetCustomHeadId
+  * Removed Function PlaceSettings.SetCustomIdleAlt1AnimationEnabled
+  * Removed Function PlaceSettings.SetCustomIdleAlt1AnimationId
+  * Removed Function PlaceSettings.SetCustomIdleAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomIdleAnimationId
+  * Removed Function PlaceSettings.SetCustomJacketAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomJacketAccessoryId
+  * Removed Function PlaceSettings.SetCustomJumpAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomJumpAnimationId
+  * Removed Function PlaceSettings.SetCustomLeftArmEnabled
+  * Removed Function PlaceSettings.SetCustomLeftArmId
+  * Removed Function PlaceSettings.SetCustomLeftLegEnabled
+  * Removed Function PlaceSettings.SetCustomLeftLegId
+  * Removed Function PlaceSettings.SetCustomLeftShoesAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomLeftShoesAccessoryId
+  * Removed Function PlaceSettings.SetCustomMoodEnabled
+  * Removed Function PlaceSettings.SetCustomMoodId
+  * Removed Function PlaceSettings.SetCustomNeckAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomNeckAccessoryId
+  * Removed Function PlaceSettings.SetCustomPantsAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomPantsAccessoryId
+  * Removed Function PlaceSettings.SetCustomRightArmEnabled
+  * Removed Function PlaceSettings.SetCustomRightArmId
+  * Removed Function PlaceSettings.SetCustomRightLegEnabled
+  * Removed Function PlaceSettings.SetCustomRightLegId
+  * Removed Function PlaceSettings.SetCustomRightShoesAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomRightShoesAccessoryId
+  * Removed Function PlaceSettings.SetCustomRunAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomRunAnimationId
+  * Removed Function PlaceSettings.SetCustomShirtAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomShirtAccessoryId
+  * Removed Function PlaceSettings.SetCustomShortsAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomShortsAccessoryId
+  * Removed Function PlaceSettings.SetCustomShoulderAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomShoulderAccessoryId
+  * Removed Function PlaceSettings.SetCustomSweaterAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomSweaterAccessoryId
+  * Removed Function PlaceSettings.SetCustomSwimAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomSwimAnimationId
+  * Removed Function PlaceSettings.SetCustomSwimIdleAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomSwimIdleAnimationId
+  * Removed Function PlaceSettings.SetCustomTShirtAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomTShirtAccessoryId
+  * Removed Function PlaceSettings.SetCustomTorsoEnabled
+  * Removed Function PlaceSettings.SetCustomTorsoId
+  * Removed Function PlaceSettings.SetCustomWaistAccessoryEnabled
+  * Removed Function PlaceSettings.SetCustomWaistAccessoryId
+  * Removed Function PlaceSettings.SetCustomWalkAnimationEnabled
+  * Removed Function PlaceSettings.SetCustomWalkAnimationId
+* Added Class [PlayerRole](https://create.roblox.com/docs/reference/engine/classes/PlayerRole) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotBrowsable]
+  * Added Property [PlayerRole.Color](https://create.roblox.com/docs/reference/engine/classes/PlayerRole#Color) {🚧Read: Chat | Write: Chat} [⚡ThreadSafety: ReadSafe]
+  * Added Property [PlayerRole.Priority](https://create.roblox.com/docs/reference/engine/classes/PlayerRole#Priority) {🚧Read: Chat | Write: Chat} [⚡ThreadSafety: ReadSafe]
+  * Added Property [PlayerRole.Text](https://create.roblox.com/docs/reference/engine/classes/PlayerRole#Text) {🚧Read: Chat | Write: PluginOrOpenCloud} [⚡ThreadSafety: ReadSafe]
+* Update Class [Plugin](https://create.roblox.com/docs/reference/engine/classes/Plugin) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable]
+  * Added Function [Plugin.GetSettingAsync](https://create.roblox.com/docs/reference/engine/classes/Plugin#GetSettingAsync) (key: string) -> Variant [🏷️ Yields]
+  * Added Function [Plugin.SetSettingAsync](https://create.roblox.com/docs/reference/engine/classes/Plugin#SetSettingAsync) (key: string, value: Variant) -> null [🏷️ Yields]
+* Update Class [PluginDebugService](https://create.roblox.com/docs/reference/engine/classes/PluginDebugService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [PluginDebugService.DebugPluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginDebugService#DebugPluginAsync) (pluginId: string) -> null [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginDebugService.DiscardPluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginDebugService#DiscardPluginAsync) (pluginId: string) -> null [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginDebugService.ReloadPluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginDebugService#ReloadPluginAsync) (pluginId: string) -> null [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginDebugService.SavePluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginDebugService#SavePluginAsync) (pluginId: string, expectedRevision: string?) -> Tuple [🏷️ Yields] {🚧Assistant}
+* Added Class [PluginService](https://create.roblox.com/docs/reference/engine/classes/PluginService) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [PluginService.CreatePluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#CreatePluginAsync) [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginService.DeleteLocalPluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#DeleteLocalPluginAsync) [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginService.GetLocalPluginRevisionAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#GetLocalPluginRevisionAsync) [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginService.InstallCloudPluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#InstallCloudPluginAsync) [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginService.ListBuiltInPluginsAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#ListBuiltInPluginsAsync) [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginService.ListCloudPluginsAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#ListCloudPluginsAsync) [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginService.ListLocalPluginsAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#ListLocalPluginsAsync) [🏷️ Yields] {🚧Assistant}
+  * Added Function [PluginService.UninstallCloudPluginAsync](https://create.roblox.com/docs/reference/engine/classes/PluginService#UninstallCloudPluginAsync) [🏷️ Yields] {🚧Assistant}
+* Update Class [QueueMessage](https://create.roblox.com/docs/reference/engine/classes/QueueMessage) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
+  * Added Property [QueueMessage.IsFinalDelivery](https://create.roblox.com/docs/reference/engine/classes/QueueMessage#IsFinalDelivery): bool [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: DataStore | Write: DataStore} [⚡ThreadSafety: ReadSafe]
 * Update Class [RunService](https://create.roblox.com/docs/reference/engine/classes/RunService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [RunService.GetRobloxArchitecture](https://create.roblox.com/docs/reference/engine/classes/RunService#GetRobloxArchitecture) () -> string {🚧Basic}
+  * Changed the parameters of Function [RunService.BindToAnimation](https://create.roblox.com/docs/reference/engine/classes/RunService#BindToAnimation)
+    from: (function: Function, frequency: StepFrequency = Hz30, priority: int = 2000)
+    to: (function: Function, frequency: StepFrequency = Hz60, priority: int = 2000)
+  * Changed the parameters of Function [RunService.BindToAnimationParallel](https://create.roblox.com/docs/reference/engine/classes/RunService#BindToAnimationParallel)
+    from: (function: Function, frequency: StepFrequency = Hz30, priority: int = 2000)
+    to: (function: Function, frequency: StepFrequency = Hz60, priority: int = 2000)
+  * Changed the parameters of Function [RunService.BindToSimulation](https://create.roblox.com/docs/reference/engine/classes/RunService#BindToSimulation)
+    from: (function: Function, frequency: StepFrequency = Hz30, priority: int = 2000)
+    to: (function: Function, frequency: StepFrequency = Hz60, priority: int = 2000)
+  * Changed the parameters of Function [RunService.BindToSimulationParallel](https://create.roblox.com/docs/reference/engine/classes/RunService#BindToSimulationParallel)
+    from: (function: Function, frequency: StepFrequency = Hz30, priority: int = 2000)
+    to: (function: Function, frequency: StepFrequency = Hz60, priority: int = 2000)
+* Update Class [ScriptDiagnosticsService](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [ScriptDiagnosticsService.OpenDiagnosticLink](https://create.roblox.com/docs/reference/engine/classes/ScriptDiagnosticsService#OpenDiagnosticLink) (uri: string, diagnosticIndex: int) -> null
+  * Removed Function ScriptDiagnosticsService.OpenDiagnosticDocumentation
+* Update Class [ScriptEditorService](https://create.roblox.com/docs/reference/engine/classes/ScriptEditorService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [ScriptEditorService.OpenContentMapTextAsync](https://create.roblox.com/docs/reference/engine/classes/ScriptEditorService#OpenContentMapTextAsync) (path: string, options: Dictionary = nil) -> Tuple [🏷️ Yields]
 * Update Class [SerializationService](https://create.roblox.com/docs/reference/engine/classes/SerializationService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Changed the capabilities of Function [SerializationService.DeserializeValue](https://create.roblox.com/docs/reference/engine/classes/SerializationService#DeserializeValue)
-    from: {🚧PluginOrOpenCloud}
-    to: {🚧None}
-  * Changed the capabilities of Function [SerializationService.SerializeValue](https://create.roblox.com/docs/reference/engine/classes/SerializationService#SerializeValue)
-    from: {🚧PluginOrOpenCloud}
-    to: {🚧None}
+  * Added Function [SerializationService.ExportContentToBufferAsync](https://create.roblox.com/docs/reference/engine/classes/SerializationService#ExportContentToBufferAsync) (instances: Instances, format: ContentExportFormat, params: Dictionary = nil) -> Dictionary [🏷️ Yields] {🚧PluginOrOpenCloud}
 * Update Class [DataModel](https://create.roblox.com/docs/reference/engine/classes/DataModel) [⬆️Extends: ServiceProvider] [🧠Memory: Instances] [🏷️ NotCreatable]
-  * Added Event [DataModel.ClientMemoryPressureChanged](https://create.roblox.com/docs/reference/engine/classes/DataModel#ClientMemoryPressureChanged) {🚧Basic}
-* Update Class [Sound](https://create.roblox.com/docs/reference/engine/classes/Sound) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [Sound](https://create.roblox.com/docs/reference/engine/classes/Sound) from `Internal` to `Instances`
-* Update Class [SoundGroup](https://create.roblox.com/docs/reference/engine/classes/SoundGroup) [⬆️Extends: Instance] [🧠Memory: Instances]
-  * Changed MemoryCategory of Class [SoundGroup](https://create.roblox.com/docs/reference/engine/classes/SoundGroup) from `Internal` to `Instances`
-* Update Class [SoundService](https://create.roblox.com/docs/reference/engine/classes/SoundService) [⬆️Extends: Instance] [🧠Memory: Internal] [🏷️ NotCreatable] [🏷️ Service]
-  * Changed MemoryCategory of Class [SoundService](https://create.roblox.com/docs/reference/engine/classes/SoundService) from `Instances` to `Internal`
-* Update Class [SoundShimService](https://create.roblox.com/docs/reference/engine/classes/SoundShimService) [⬆️Extends: Instance] [🧠Memory: Internal] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Changed MemoryCategory of Class [SoundShimService](https://create.roblox.com/docs/reference/engine/classes/SoundShimService) from `Instances` to `Internal`
-* Update Class [StudioDeviceSimulatorService](https://create.roblox.com/docs/reference/engine/classes/StudioDeviceSimulatorService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [StudioDeviceSimulatorService.GetSimulatorStateAsync](https://create.roblox.com/docs/reference/engine/classes/StudioDeviceSimulatorService#GetSimulatorStateAsync) (simulatorName: string) -> Dictionary [🏷️ Yields] {🚧Assistant}
-  * Added Function [StudioDeviceSimulatorService.SetSimulatorControlAsync](https://create.roblox.com/docs/reference/engine/classes/StudioDeviceSimulatorService#SetSimulatorControlAsync) (simulatorName: string, controlId: string, value: Variant) -> null [🏷️ Yields] {🚧Assistant}
-* Update Class [StudioService](https://create.roblox.com/docs/reference/engine/classes/StudioService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [StudioService.PromptAccessDirectoryAsync](https://create.roblox.com/docs/reference/engine/classes/StudioService#PromptAccessDirectoryAsync) (reason: string, mountDir: string, options: Dictionary = nil) -> string? [🏷️ Yields]
-  * Added Function [StudioService.PromptAccessFilesAsync](https://create.roblox.com/docs/reference/engine/classes/StudioService#PromptAccessFilesAsync) (reason: string, mountDir: string, options: Dictionary = nil) -> Array? [🏷️ Yields]
-  * Added Event [StudioService.AccessRevoked](https://create.roblox.com/docs/reference/engine/classes/StudioService#AccessRevoked)
-* Update Class [TweenService](https://create.roblox.com/docs/reference/engine/classes/TweenService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
-  * Added Function [TweenService.GetValueFromTweenInfo](https://create.roblox.com/docs/reference/engine/classes/TweenService#GetValueFromTweenInfo) (tweenInfo: TweenInfo, alpha: float) -> float {🚧Basic} [⚡ThreadSafety: Safe]
-* Update Class [VideoPlayer](https://create.roblox.com/docs/reference/engine/classes/VideoPlayer) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotBrowsable]
-  * Added Property [VideoPlayer.InternalVideoUsageLabel](https://create.roblox.com/docs/reference/engine/classes/VideoPlayer#InternalVideoUsageLabel): string [🏷️ Hidden] {🚧Read: Audio, UI, InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
-* Added Class [VirtualFileSystem](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem) {🔒None} [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
-  * Added Function [VirtualFileSystem.CreateDirectoryAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#CreateDirectoryAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.ExistsAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#ExistsAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.GetInfoAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#GetInfoAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.GetMountsAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#GetMountsAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.GetRealPathAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#GetRealPathAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.ListAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#ListAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.ListInfoAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#ListInfoAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.MountAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#MountAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.ReadAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#ReadAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.RemoveAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#RemoveAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.UnmountAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#UnmountAsync) [🏷️ Yields]
-  * Added Function [VirtualFileSystem.WriteAsync](https://create.roblox.com/docs/reference/engine/classes/VirtualFileSystem#WriteAsync) [🏷️ Yields]
-* Added Class [LoadedFile](https://create.roblox.com/docs/reference/engine/classes/LoadedFile) {🔒None} [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
-  * Added Function [LoadedFile.Destroy](https://create.roblox.com/docs/reference/engine/classes/LoadedFile#Destroy)
-  * Added Function [LoadedFile.GetMimeType](https://create.roblox.com/docs/reference/engine/classes/LoadedFile#GetMimeType)
-  * Added Function [LoadedFile.GetSizeBytes](https://create.roblox.com/docs/reference/engine/classes/LoadedFile#GetSizeBytes)
-  * Added Function [LoadedFile.CreateDataModelContentAsync](https://create.roblox.com/docs/reference/engine/classes/LoadedFile#CreateDataModelContentAsync) [🏷️ Yields]
-  * Added Function [LoadedFile.ReadBytesAsync](https://create.roblox.com/docs/reference/engine/classes/LoadedFile#ReadBytesAsync) [🏷️ Yields]
-* Update Class [SceneSnapshot](https://create.roblox.com/docs/reference/engine/classes/SceneSnapshot) [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
-  * Added Function [SceneSnapshot.GetEnvironment](https://create.roblox.com/docs/reference/engine/classes/SceneSnapshot#GetEnvironment) () -> Dictionary
-* Update Class [VirtualInput](https://create.roblox.com/docs/reference/engine/classes/VirtualInput) [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
-  * Added Property [VirtualInput.ScreenInsets](https://create.roblox.com/docs/reference/engine/classes/VirtualInput#ScreenInsets): ScreenInsets [⚡ThreadSafety: ReadSafe]
-  * Added Function [VirtualInput.SendTouch](https://create.roblox.com/docs/reference/engine/classes/VirtualInput#SendTouch) (touchId: int, state: UserInputState, position: Vector2) -> null
-* Removed Class Blob
-* Update Enum [AnimationNodeType](https://create.roblox.com/docs/reference/engine/enums/AnimationNodeType)
-  * Added EnumItem `CompositeNode` (15)
-* Update Enum [ConnectionError](https://create.roblox.com/docs/reference/engine/enums/ConnectionError)
-  * Added EnumItem `ServerOutOfMemory` (289)
-* Added Enum [MemoryPressure](https://create.roblox.com/docs/reference/engine/enums/MemoryPressure)
-  * Added EnumItem `Normal` (0)
-  * Added EnumItem `Critical` (1)
-  * Added EnumItem `Severe` (2)
-* Added Enum [PlayerPresence](https://create.roblox.com/docs/reference/engine/enums/PlayerPresence)
-  * Added EnumItem `Loading` (0)
-  * Added EnumItem `Connected` (1)
-* Added Enum [VirtualFileAccessMode](https://create.roblox.com/docs/reference/engine/enums/VirtualFileAccessMode)
-  * Added EnumItem `Read` (0)
-  * Added EnumItem `ReadWrite` (1)
+  * Added Function [DataModel.GetVipServerNumericId](https://create.roblox.com/docs/reference/engine/classes/DataModel#GetVipServerNumericId) () -> int64
+* Update Class [SocialService](https://create.roblox.com/docs/reference/engine/classes/SocialService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Changed the parameters of Event [SocialService.ShowPromptFeedbackSubmission](https://create.roblox.com/docs/reference/engine/classes/SocialService#ShowPromptFeedbackSubmission)
+    from: (feedbackType: FeedbackType)
+    to: (feedbackType: FeedbackType, promptOptions: Dictionary?)
+* Update Class [Studio](https://create.roblox.com/docs/reference/engine/classes/Studio) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Property [Studio.Allow Local Plugins To Create Assets](https://create.roblox.com/docs/reference/engine/classes/Studio#Allow%20Local%20Plugins%20To%20Create%20Assets): bool [⚡ThreadSafety: ReadSafe]
+  * Added Property [Studio.CameraLogarithmicZoom](https://create.roblox.com/docs/reference/engine/classes/Studio#CameraLogarithmicZoom): bool [⚡ThreadSafety: ReadSafe]
+  * Added Property [Studio.CameraMode](https://create.roblox.com/docs/reference/engine/classes/Studio#CameraMode): StudioCameraMode [🏷️ NotReplicated] [⚡ThreadSafety: ReadSafe]
+  * Added Property [Studio.CameraZoomStep](https://create.roblox.com/docs/reference/engine/classes/Studio#CameraZoomStep): float [⚡ThreadSafety: ReadSafe]
+* Update Class [TestService](https://create.roblox.com/docs/reference/engine/classes/TestService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ Service]
+  * Added Function [TestService.RegisterRunner](https://create.roblox.com/docs/reference/engine/classes/TestService#RegisterRunner) (name: string, runner: Dictionary) -> null {🚧InternalTest}
+* Update Class [TextChannel](https://create.roblox.com/docs/reference/engine/classes/TextChannel) [⬆️Extends: Instance] [🧠Memory: Instances]
+  * Changed the parameters of Function [TextChannel.SendDictatedSpeechAsync](https://create.roblox.com/docs/reference/engine/classes/TextChannel#SendDictatedSpeechAsync)
+    from: (message: string)
+    to: (message: string, telemetryData: Dictionary = nil)
+  * Changed the parameters of Function [TextChannel.SendInternalAsync](https://create.roblox.com/docs/reference/engine/classes/TextChannel#SendInternalAsync)
+    from: (message: string, metadata: string = )
+    to: (message: string, metadata: string = , telemetryData: Dictionary = nil)
+  * Changed the parameters of Function [TextChannel.SendPresetAsync](https://create.roblox.com/docs/reference/engine/classes/TextChannel#SendPresetAsync)
+    from: (presetId: string)
+    to: (presetId: string, telemetryData: Dictionary = nil)
+* Update Class [TextChatService](https://create.roblox.com/docs/reference/engine/classes/TextChatService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service]
+  * Changed the parameters of Function [TextChatService.SendDictatedSpeechUniverseChatAsync](https://create.roblox.com/docs/reference/engine/classes/TextChatService#SendDictatedSpeechUniverseChatAsync)
+    from: (text: string)
+    to: (text: string, telemetryData: Dictionary = nil)
+  * Changed the parameters of Function [TextChatService.SendUniverseChatMessageAsync](https://create.roblox.com/docs/reference/engine/classes/TextChatService#SendUniverseChatMessageAsync)
+    from: (text: string, metadata: string)
+    to: (text: string, metadata: string, telemetryData: Dictionary = nil)
+  * Changed the parameters of Function [TextChatService.SendUniverseChatPresetAsync](https://create.roblox.com/docs/reference/engine/classes/TextChatService#SendUniverseChatPresetAsync)
+    from: (presetId: string)
+    to: (presetId: string, telemetryData: Dictionary = nil)
+* Update Class [WindowProtocolService](https://create.roblox.com/docs/reference/engine/classes/WindowProtocolService) [⬆️Extends: Instance] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ Service] [🏷️ NotReplicated]
+  * Added Function [WindowProtocolService.IsFullscreen](https://create.roblox.com/docs/reference/engine/classes/WindowProtocolService#IsFullscreen) (windowId: int) -> bool
+  * Added Function [WindowProtocolService.SetFullscreen](https://create.roblox.com/docs/reference/engine/classes/WindowProtocolService#SetFullscreen) (windowId: int, enabled: bool, context: Dictionary) -> bool
+  * Added Event [WindowProtocolService.OnFullscreenChanged](https://create.roblox.com/docs/reference/engine/classes/WindowProtocolService#OnFullscreenChanged)
+* Added Class [TestDiscovery](https://create.roblox.com/docs/reference/engine/classes/TestDiscovery) {🔒None} [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
+  * Added Function [TestDiscovery.DeclareTest](https://create.roblox.com/docs/reference/engine/classes/TestDiscovery#DeclareTest) {🚧InternalTest}
+  * Added Function [TestDiscovery.IsOpen](https://create.roblox.com/docs/reference/engine/classes/TestDiscovery#IsOpen) {🚧InternalTest}
+  * Added Function [TestDiscovery.ReportError](https://create.roblox.com/docs/reference/engine/classes/TestDiscovery#ReportError) {🚧InternalTest}
+* Added Class [TestRunRequest](https://create.roblox.com/docs/reference/engine/classes/TestRunRequest) {🔒None} [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
+  * Added Function [TestRunRequest.GetTests](https://create.roblox.com/docs/reference/engine/classes/TestRunRequest#GetTests) {🚧InternalTest}
+  * Added Function [TestRunRequest.ReportResult](https://create.roblox.com/docs/reference/engine/classes/TestRunRequest#ReportResult) {🚧InternalTest}
+  * Added Function [TestRunRequest.ReportStarted](https://create.roblox.com/docs/reference/engine/classes/TestRunRequest#ReportStarted) {🚧InternalTest}
+* Update Class [TestRunResult](https://create.roblox.com/docs/reference/engine/classes/TestRunResult) [⬆️Extends: Object] [🧠Memory: Instances] [🏷️ NotCreatable] [🏷️ NotReplicated]
+  * Added Property [TestRunResult.Cancelled](https://create.roblox.com/docs/reference/engine/classes/TestRunResult#Cancelled): int [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [TestRunResult.TimedOut](https://create.roblox.com/docs/reference/engine/classes/TestRunResult#TimedOut): int [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+  * Added Property [TestRunResult.Unsupported](https://create.roblox.com/docs/reference/engine/classes/TestRunResult#Unsupported): int [🏷️ ReadOnly] [🏷️ NotReplicated] {🚧Read: InternalTest | Write: InternalTest} [⚡ThreadSafety: ReadSafe]
+* Added Enum [AccountLinkAvailability](https://create.roblox.com/docs/reference/engine/enums/AccountLinkAvailability)
+  * Added EnumItem `Available` (0)
+  * Added EnumItem `DeviceIneligible` (1)
+  * Added EnumItem `PlayerIneligible` (2)
+* Added Enum [ContentExportFormat](https://create.roblox.com/docs/reference/engine/enums/ContentExportFormat)
+  * Added EnumItem `Gltf` (0)
+  * Added EnumItem `Obj` (1)
+* Added Enum [ContentExportIssue](https://create.roblox.com/docs/reference/engine/enums/ContentExportIssue)
+  * Added EnumItem `PermissionNotGranted` (0)
+  * Added EnumItem `GeometryUnavailable` (1)
+  * Added EnumItem `TextureUnavailable` (2)
+  * Added EnumItem `BonesCollapsed` (3)
+  * Added EnumItem `SkinningUnavailable` (4)
+  * Added EnumItem `InvalidSkinningData` (5)
+* Added Enum [MergeConflictType](https://create.roblox.com/docs/reference/engine/enums/MergeConflictType)
+  * Added EnumItem `DivergedProperty` (0)
+  * Added EnumItem `RemovedModifiedInstance` (1)
+  * Added EnumItem `Cycle` (2)
+  * Added EnumItem `DanglingParent` (3)
+  * Added EnumItem `DanglingReference` (4)
+  * Added EnumItem `PropertyConsistency` (5)
+* Update Enum [MergeStatus](https://create.roblox.com/docs/reference/engine/enums/MergeStatus)
+  * Added EnumItem `Recovering` (3)
+* Added Enum [NavigationGenerationScope](https://create.roblox.com/docs/reference/engine/enums/NavigationGenerationScope)
+  * Added EnumItem `All` (0)
+  * Added EnumItem `Include` (1)
+  * Added EnumItem `Agent` (2)
+* Added Enum [NavigationModifierMode](https://create.roblox.com/docs/reference/engine/enums/NavigationModifierMode)
+  * Added EnumItem `Obstacle` (0)
+  * Added EnumItem `Ignored` (1)
+  * Added EnumItem `Excluded` (2)
+* Added Enum [NavigationPathFollowerStatus](https://create.roblox.com/docs/reference/engine/enums/NavigationPathFollowerStatus)
+  * Added EnumItem `Ready` (0)
+  * Added EnumItem `Waiting` (1)
+  * Added EnumItem `TraversingPath` (2)
+  * Added EnumItem `TraversingLink` (3)
+  * Added EnumItem `Arrived` (4)
+  * Added EnumItem `Failed` (5)
+* Added Enum [NavigationPathStatus](https://create.roblox.com/docs/reference/engine/enums/NavigationPathStatus)
+  * Added EnumItem `Complete` (0)
+  * Added EnumItem `Partial` (1)
+  * Added EnumItem `InvalidStart` (2)
+  * Added EnumItem `Canceled` (3)
+* Added Enum [PromptAccountLinkResult](https://create.roblox.com/docs/reference/engine/enums/PromptAccountLinkResult)
+  * Added EnumItem `ExternalFlowStarted` (0)
+  * Added EnumItem `InExperienceFlowClosed` (1)
+  * Added EnumItem `DeviceIneligible` (2)
+  * Added EnumItem `PlayerIneligible` (3)
+  * Added EnumItem `ExperienceIneligible` (4)
+  * Added EnumItem `Failed` (5)
+* Added Enum [SlimEligibilityProblemType](https://create.roblox.com/docs/reference/engine/enums/SlimEligibilityProblemType)
+  * Added EnumItem `Unknown` (0)
+  * Added EnumItem `PartNotAnchored` (1)
+  * Added EnumItem `HasHumanoid` (2)
+  * Added EnumItem `CsgMissingAssetId` (3)
+  * Added EnumItem `AncestorIsSlimEnabled` (4)
+* Added Enum [StudioCameraMode](https://create.roblox.com/docs/reference/engine/enums/StudioCameraMode)
+  * Added EnumItem `Adaptive` (0)
+  * Added EnumItem `FirstPerson` (1)
+  * Added EnumItem `Orbit` (2)
+* Added Enum [SyncConflictResolution](https://create.roblox.com/docs/reference/engine/enums/SyncConflictResolution)
+  * Added EnumItem `Abort` (0)
+  * Added EnumItem `KeepStudio` (1)
+  * Added EnumItem `KeepDisk` (2)
+* Update Enum [TestCaseStatus](https://create.roblox.com/docs/reference/engine/enums/TestCaseStatus)
+  * Added EnumItem `Cancelled` (4)
+  * Added EnumItem `Unsupported` (5)
+* Update Enum [TextInputType](https://create.roblox.com/docs/reference/engine/enums/TextInputType)
+  * Added EnumItem `AlphanumericCode` (11)
